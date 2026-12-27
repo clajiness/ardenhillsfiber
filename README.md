@@ -1,43 +1,34 @@
-# Astro Starter Kit: Minimal
+# Arden Hills Fiber
+
+Arden Hills Fiber is an independent, resident-operated civic information website covering fiber broadband deployment in Arden Hills, Minnesota. It operates independently of the City of Arden Hills and internet service providers.
+
+The site is built as static HTML with Astro and Tailwind CSS. It uses system fonts and local assets, with no client-side JavaScript, analytics, or cookies. The initial pages establish the structure for reporting. Timeline entries, reporting, and source documents will be added as they are verified.
+
+## Local development
+
+Use the Node.js version pinned in `.nvmrc` and the npm version listed in `package.json`.
 
 ```sh
-npm create astro@latest -- --template minimal
+nvm use
+npm ci
+npm run dev -- --background
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Astro normally serves the development site at `http://localhost:4321`. Use the local URL printed by Astro if it selects a different port.
 
-## 🚀 Project Structure
+| Command | Purpose |
+| --- | --- |
+| `npm run astro -- dev status` | Check the background development server |
+| `npm run astro -- dev logs` | Read development server logs |
+| `npm run astro -- dev stop` | Stop the background development server |
+| `npm run build` | Generate the static site in `dist/` |
+| `npm run preview` | Preview the production build locally |
 
-Inside of your Astro project, you'll see the following folders and files:
+## Project structure
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+- `src/pages/` contains the homepage and the Timeline, The Issues, Updates, Sources, FAQ, and About routes.
+- `src/layouts/` and `src/components/` contain the shared page structure, navigation, and wordmark.
+- `src/styles/global.css` defines the Tailwind theme and shared styles.
+- `public/` contains static assets such as the favicon.
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+See [AGENTS.md](./AGENTS.md) for editorial and development guidance. The repository owner handles Git operations and deployments.

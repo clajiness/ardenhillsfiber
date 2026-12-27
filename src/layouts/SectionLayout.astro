@@ -1,0 +1,22 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="site-width py-9 sm:py-14">
+    <header class="border-b border-rule pb-7 sm:pb-9">
+      <h1 class="section-title">{title}</h1>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{description}</p>
+    </header>
+    <div class="reading-column mt-8 sm:mt-10">
+      <slot />
+    </div>
+  </div>
+</BaseLayout>
