@@ -1,1 +1,167 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-editorial: Georgia, Cambria, "Times New Roman", serif;
+  --color-ink: #182c38;
+  --color-paper: #f8f6ef;
+  --color-surface: #fffdf8;
+  --color-sea: #315f58;
+  --color-muted: #495a5c;
+  --color-rule: #cbd2c9;
+  --color-wash: #e9efe8;
+  --color-mist: #c9dfd7;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--color-sea);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .site-width {
+    @apply mx-auto w-full max-w-[74rem] px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.14em];
+  }
+
+  .wordmark {
+    @apply inline-flex items-center gap-3 font-editorial text-[1.4rem] leading-tight font-bold tracking-[-0.035em] sm:text-[1.7rem];
+  }
+
+  .wordmark img {
+    @apply shrink-0;
+  }
+
+  .wordmark-accent {
+    @apply text-sea;
+  }
+
+  .site-nav {
+    @apply border-y border-rule bg-surface;
+  }
+
+  .site-nav ul {
+    @apply grid grid-cols-4 sm:flex sm:flex-wrap sm:gap-x-4;
+  }
+
+  .site-nav a {
+    @apply flex min-h-11 items-center justify-center border-b-2 border-transparent px-1 text-center text-sm leading-snug font-semibold text-muted sm:px-3;
+  }
+
+  .site-nav a:hover,
+  .site-nav a[aria-current="page"] {
+    @apply border-sea text-ink;
+  }
+
+  .site-nav a[aria-current="page"] {
+    @apply bg-wash;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-10 focus:bg-surface focus:px-4 focus:py-3 focus:font-semibold;
+  }
+
+  .hero-title {
+    @apply font-editorial text-[clamp(2.5rem,7vw,5rem)] leading-[1.04] tracking-[-0.055em];
+  }
+
+  .section-title {
+    @apply font-editorial text-[clamp(2.7rem,6vw,4.5rem)] leading-[1.05] tracking-[-0.05em];
+  }
+
+  .home-section-title {
+    @apply font-editorial text-[clamp(2rem,4vw,2.8rem)] leading-tight tracking-[-0.045em];
+  }
+
+  .primary-link {
+    @apply inline-flex min-h-11 items-center gap-3 bg-ink px-4 py-2.5 text-sm font-semibold text-surface hover:bg-sea;
+  }
+
+  .reporting-status {
+    @apply border-l-2 border-sea bg-wash px-4 py-3 text-sm leading-relaxed;
+  }
+
+  .coverage-grid {
+    @apply grid gap-px border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-3;
+  }
+
+  .coverage-card {
+    @apply relative bg-surface p-5 hover:bg-wash focus-within:bg-wash sm:p-6;
+  }
+
+  .coverage-card h3 {
+    @apply pr-8 font-editorial text-2xl leading-tight tracking-tight;
+  }
+
+  .coverage-card a::after {
+    @apply absolute inset-0 content-[''];
+  }
+
+  .coverage-card a:focus-visible {
+    outline: none;
+  }
+
+  .coverage-card a:focus-visible::after {
+    outline: 2px solid var(--color-sea);
+    outline-offset: -3px;
+  }
+
+  .coverage-card p {
+    @apply mt-2 text-sm leading-relaxed text-muted;
+  }
+
+  .coverage-arrow {
+    @apply absolute top-5 right-5 text-lg leading-tight text-sea sm:top-6 sm:right-6;
+  }
+
+  .reading-column {
+    @apply max-w-2xl space-y-4 text-base leading-relaxed text-muted sm:text-lg;
+  }
+
+  .reading-column h2 {
+    @apply mt-8 font-editorial text-2xl leading-tight tracking-tight text-ink sm:text-3xl;
+  }
+
+  .reading-column h2:first-child {
+    @apply mt-0;
+  }
+
+  .reading-column ul {
+    @apply list-disc space-y-2 ps-6;
+  }
+
+  .reading-column a,
+  .footer-link {
+    @apply font-semibold underline decoration-1 underline-offset-4;
+  }
+
+  .reading-column a {
+    @apply text-sea hover:text-ink;
+  }
+
+  .site-footer {
+    @apply border-t border-ink bg-ink text-surface;
+  }
+
+  .site-footer .wordmark-accent,
+  .footer-link {
+    @apply text-mist;
+  }
+
+  .site-footer a:focus-visible {
+    outline-color: var(--color-mist);
+  }
+
+  .footer-link {
+    @apply w-fit text-sm leading-relaxed hover:text-surface;
+  }
+}

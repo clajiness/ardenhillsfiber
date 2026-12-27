@@ -1,16 +1,51 @@
 ---
+import FiberIllustration from '../components/FiberIllustration.astro';
+import ReportingStatus from '../components/ReportingStatus.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const sections = [
+  { title: 'Timeline', href: '/timeline/', summary: 'Follow key events in the order they happened.' },
+  { title: 'The Issues', href: '/issues/', summary: 'Explore questions about construction, restoration, and access to service.' },
+  { title: 'Updates', href: '/updates/', summary: 'Find new reporting and changes to existing coverage.' },
+  { title: 'Sources', href: '/sources/', summary: 'Find the public records and primary sources behind the coverage.' },
+  { title: 'FAQ', href: '/faq/', summary: 'Get answers to common questions about the project and its coverage.' },
+  { title: 'About', href: '/about/', summary: 'Learn who runs the project and how we approach reporting.' },
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout description="An independent, resident-operated civic information project covering fiber broadband deployment in Arden Hills, Minnesota.">
+  <div class="site-width">
+    <section class="grid items-center gap-7 border-b border-rule py-9 sm:gap-9 sm:py-12 lg:grid-cols-[1.4fr_1fr] lg:gap-12 lg:py-16" aria-labelledby="home-title">
+      <div>
+        <p class="eyebrow mb-4 text-sea">Independent local coverage</p>
+        <h1 id="home-title" class="hero-title">Fiber broadband<br /> in Arden Hills</h1>
+        <p class="mt-5 max-w-lg text-lg leading-relaxed text-muted">
+          This resident-run project follows the local fiber rollout and the public records behind it.
+          We’re independent of the City of Arden Hills and internet service providers.
+        </p>
+        <a class="primary-link mt-6" href="/about/">
+          About the project <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <FiberIllustration />
+    </section>
+
+    <section class="py-9 sm:py-12" aria-labelledby="coverage-title">
+      <div class="mb-6 grid items-end gap-5 sm:grid-cols-[1fr_1.65fr] sm:gap-8">
+        <h2 id="coverage-title" class="home-section-title">Explore the site</h2>
+        <ReportingStatus>
+          The first timeline entries, source documents, and reporting are still being prepared.
+        </ReportingStatus>
+      </div>
+      <ul class="coverage-grid" role="list">
+        {sections.map(({ title, href, summary }) => (
+          <li class="coverage-card">
+            <h3><a href={href}>{title}</a></h3>
+            <span class="coverage-arrow" aria-hidden="true">→</span>
+            <p>{summary}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</BaseLayout>
