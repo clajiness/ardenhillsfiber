@@ -1,6 +1,6 @@
 # Arden Hills Fiber
 
-Arden Hills Fiber is an independent, resident-operated civic information website covering fiber broadband deployment in Arden Hills, Minnesota. It operates independently of the City of Arden Hills and internet service providers.
+Arden Hills Fiber is a civic information website run by one Arden Hills resident. It covers local fiber broadband deployment independently of the City of Arden Hills, the North Suburban Communications Commission and internet service providers.
 
 The site is built as static HTML with Astro and Tailwind CSS. It uses system fonts and local assets, with no client-side JavaScript, analytics, or cookies. The initial pages establish the structure for reporting. Timeline entries, reporting, and source documents will be added as they are verified.
 
