@@ -1,16 +1,25 @@
 ---
 import ReportingStatus from '../components/ReportingStatus.astro';
+import SourceLink from '../components/SourceLink.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 ---
 
-<SectionLayout title="The Issues" description="Questions residents may have about the local fiber rollout.">
-  <ReportingStatus>
-    Reporting on these questions is in preparation.
-  </ReportingStatus>
-  <h2>Questions we plan to cover</h2>
-  <ul>
-    <li>Where can residents find information about planned construction?</li>
-    <li>What do public records say about how disturbed areas should be restored?</li>
-    <li>How can residents check whether service is available at their address?</li>
-  </ul>
+<SectionLayout title="The Issues" description="What the franchise requirement could mean for construction, neighborhood coverage, service and costs.">
+  <ReportingStatus />
+  <h2 id="permits">Construction permits and franchise agreements</h2>
+  <p>A right-of-way permit governs physical work in public spaces such as streets and utility easements. Arden Hills staff described using the ordinary permit process to coordinate work, require restoration and inspect construction. A franchise is a broader agreement that can set obligations for coverage, customer service, payment and enforcement. Read the <SourceLink source="S1" document="memo" /> and <SourceLink source="S7" document="definitions" />.</p>
+  <p>The February resolution puts the franchise step before the city issues a construction permit. The January staff memo envisioned keeping the ordinary permitting protections after franchise clearance. Read <SourceLink source="S3" document="resolution" /> and the <SourceLink source="S3" document="letter" />.</p>
+
+  <h2 id="coverage">Coverage and consumer protection</h2>
+  <p>Council members and commission counsel discussed whether providers might bypass some neighborhoods and how a franchise could provide recourse for customer-service complaints. Mayor David Grant also raised construction and restoration standards. Read the <SourceLink source="S6" document="minutes" />.</p>
+  <p>City staff described the Woodbury agreement with Intrepid as setting a five-year citywide buildout obligation, an open-access network for retail providers and discounts for seniors and people with disabilities. Whether Gateway would agree to any of those terms in Arden Hills remains open. Read the <SourceLink source="S1" document="memo" />.</p>
+
+  <h2 id="fees">Franchise fees and revenue</h2>
+  <p>The January staff memo lists a fee of 5% of gross revenue under the Woodbury agreement. In July, Councilmember Emily Rousseau made a rough estimate of about $27,000 per year for Arden Hills, excluding multifamily housing. Commission attorney Michael Bradley called it a guess. Any Gateway fee, its effect on deployment and whether residents would see higher prices remain unknown. Read the <SourceLink source="S1" document="memo" /> and <SourceLink source="S6" document="revenue" />.</p>
+  <p>Bradley said revenue from the existing cable arrangement had declined. He described two separate payments under that arrangement. Most of the cable franchise fee goes to the city. A separate public, educational and governmental access fee, known as a PEG fee, goes to the commission to support NineNorth and access television. Read the <SourceLink source="S6" document="revenue" /> and <SourceLink source="S8" document="governance" />.</p>
+
+  <h2 id="legal">Which Minnesota law applies?</h2>
+  <p>Minnesota’s definition of a telecommunications right-of-way user includes people or companies that own or control facilities carrying voice or data in public rights-of-way, or seek to do so. It generally excludes cable communications systems regulated under Chapter 238. State law allows local governments to regulate construction and recover qualifying management costs, and bars them from requiring a franchise from qualifying telecommunications right-of-way users. See <SourceLink source="S7" document="definitions" />, <SourceLink source="S7" document="permits" /> and <SourceLink source="S7" document="cable" />.</p>
+  <p>The dispute is whether an internet-only network such as Gateway’s falls under the cable communications framework. The city’s resolution and commission counsel rely on that framework. Gateway’s public petition argues that cable television rules should not apply to its internet-only service. Those are disputed interpretations. Read <SourceLink source="S3" document="resolution" />, the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S9" document="petition" />.</p>
+  <p>Bradley also defended the state-law basis for franchising on behalf of other local governments in a related federal proceeding. The applicability of any court or federal agency decision to Arden Hills remains unverified in this coverage. Read <SourceLink source="S10" document="statement" />.</p>
 </SectionLayout>

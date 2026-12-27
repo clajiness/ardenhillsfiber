@@ -1,10 +1,25 @@
 ---
 import ReportingStatus from '../components/ReportingStatus.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
+import { sources } from '../data/reporting';
 ---
 
-<SectionLayout title="Sources" description="The public records and other primary materials used in our reporting.">
-  <ReportingStatus>
-    The source index is in preparation. As reporting is published, this page will link to its underlying records.
-  </ReportingStatus>
+<SectionLayout title="Sources" description="City records, Minnesota statutes and public statements cited in the reporting.">
+  <ReportingStatus />
+  <p>PDF links open at the relevant page where the viewer supports it. The page references below use the numbering printed on the documents.</p>
+  <ol class="divide-y divide-rule" role="list">
+    {Object.entries(sources).map(([id, source]) => (
+      <li id={id.toLowerCase()} class="space-y-3 py-6">
+        <h2><span class="eyebrow mr-2 align-middle text-sea">{id}</span>{source.title}</h2>
+        <p>{source.note}</p>
+        <ul>
+          {Object.values(source.links).map(({ label, href }) => (
+            <li><a href={href}>{label}</a></li>
+          ))}
+        </ul>
+      </li>
+    ))}
+  </ol>
+  <h2 id="outstanding-records">Records still outstanding</h2>
+  <p>The adopted resolution is documented by the <a href="#s4">February vote record</a>. The separately signed resolution and the commission’s original December 8 meeting record are still outstanding. We also lack Gateway’s full application and a current permit record.</p>
 </SectionLayout>

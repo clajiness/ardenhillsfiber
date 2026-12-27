@@ -1,19 +1,20 @@
 ---
 import FiberIllustration from '../components/FiberIllustration.astro';
 import ReportingStatus from '../components/ReportingStatus.astro';
+import SourceLink from '../components/SourceLink.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const sections = [
   { title: 'Timeline', href: '/timeline/', summary: 'Follow key events in the order they happened.' },
-  { title: 'The Issues', href: '/issues/', summary: 'Explore questions about construction, restoration, and access to service.' },
+  { title: 'The Issues', href: '/issues/', summary: 'Understand the debate over permits, coverage, fees and state law.' },
   { title: 'Updates', href: '/updates/', summary: 'Find new reporting and changes to existing coverage.' },
   { title: 'Sources', href: '/sources/', summary: 'Find the public records and primary sources behind the coverage.' },
-  { title: 'FAQ', href: '/faq/', summary: 'Get answers to common questions about the project and its coverage.' },
+  { title: 'FAQ', href: '/faq/', summary: 'Get answers about Gateway’s application, the council vote and service timing.' },
   { title: 'About', href: '/about/', summary: 'Learn who runs the project and how we approach reporting.' },
 ];
 ---
 
-<BaseLayout description="An independent, resident-operated civic information project covering fiber broadband deployment in Arden Hills, Minnesota.">
+<BaseLayout description="Independent reporting on Gateway Fiber’s application, the Arden Hills franchise requirement and the public records behind both.">
   <div class="site-width">
     <section class="grid items-center gap-7 border-b border-rule py-9 sm:gap-9 sm:py-12 lg:grid-cols-[1.4fr_1fr] lg:gap-12 lg:py-16" aria-labelledby="home-title">
       <div>
@@ -21,22 +22,27 @@ const sections = [
         <h1 id="home-title" class="hero-title">Fiber broadband<br /> in Arden Hills</h1>
         <p class="mt-5 max-w-lg text-lg leading-relaxed text-muted">
           This resident-run project follows the local fiber rollout and the public records behind it.
-          We’re independent of the City of Arden Hills and internet service providers.
+          We’re independent of the City of Arden Hills, the North Suburban Communications Commission and internet service providers.
         </p>
-        <a class="primary-link mt-6" href="/about/">
-          About the project <span aria-hidden="true">→</span>
+        <a class="primary-link mt-6" href="/timeline/">
+          Read the timeline <span aria-hidden="true">→</span>
         </a>
       </div>
       <FiberIllustration />
     </section>
 
-    <section class="py-9 sm:py-12" aria-labelledby="coverage-title">
-      <div class="mb-6 grid items-end gap-5 sm:grid-cols-[1fr_1.65fr] sm:gap-8">
-        <h2 id="coverage-title" class="home-section-title">Explore the site</h2>
-        <ReportingStatus>
-          The first timeline entries, source documents, and reporting are still being prepared.
-        </ReportingStatus>
+    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="reporting-title">
+      <h2 id="reporting-title" class="home-section-title">What do city records say about Gateway’s fiber plan?</h2>
+      <div class="reading-column mt-5">
+        <p>In January 2026, city staff reported that Gateway Fiber had applied to install fiber around Karth Lake and in nearby northeastern neighborhoods. Staff wanted to coordinate installation with planned road work. Read the <SourceLink source="S1" document="memo" />.</p>
+        <p>On February 9, the City Council voted 5–0 on the consent calendar that included Resolution 2026-007. The resolution delegates broadband franchising authority to the North Suburban Communications Commission and directs staff to require a franchise before issuing fiber construction permits in public rights-of-way. In April, an engineer cited the franchise requirement when asked whether Gateway’s work could be coordinated with the road project. Read the <SourceLink source="S4" document="minutes" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S5" document="minutes" />.</p>
+        <p>City officials have discussed neighborhood coverage, customer service, restoration and municipal revenue. Gateway argues that cable television rules should not apply to its internet-only service. The records reviewed leave Gateway’s current permit status and service date open. Read the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S9" document="petition" />.</p>
+        <ReportingStatus />
       </div>
+    </section>
+
+    <section class="py-9 sm:py-12" aria-labelledby="coverage-title">
+      <h2 id="coverage-title" class="home-section-title mb-6">Explore the site</h2>
       <ul class="coverage-grid" role="list">
         {sections.map(({ title, href, summary }) => (
           <li class="coverage-card">

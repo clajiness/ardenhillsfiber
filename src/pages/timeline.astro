@@ -1,10 +1,43 @@
 ---
 import ReportingStatus from '../components/ReportingStatus.astro';
+import SourceLink from '../components/SourceLink.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 ---
 
-<SectionLayout title="Timeline" description="A chronological record of fiber broadband deployment in Arden Hills.">
-  <ReportingStatus>
-    The timeline has no entries yet. Entries will describe what happened and link to records that support each date and event.
-  </ReportingStatus>
+<SectionLayout title="Timeline" description="How Arden Hills moved from a fiber permit application to a franchise requirement, as documented in city records.">
+  <ReportingStatus />
+  <ol class="divide-y divide-rule" role="list">
+    <li class="space-y-3 py-6">
+      <h2><time class="eyebrow mb-2 block text-sea" datetime="2025-10-29">October 29, 2025</time>Commission attorney outlines a franchise approach</h2>
+      <p>Michael Bradley, counsel to the North Suburban Communications Commission (NSCC), argued that a federal court decision prompted a fresh look at whether Minnesota’s cable-franchise framework could apply to broadband-only providers. He outlined possible coverage requirements, service standards and fees. The memo gives counsel’s interpretation of state law.</p>
+      <p>Read the <SourceLink source="S1" document="counsel" />.</p>
+    </li>
+    <li class="space-y-3 py-6">
+      <h2><time class="eyebrow mb-2 block text-sea" datetime="2025-12-08">December 8, 2025</time>Commission recommends referring providers to NSCC</h2>
+      <p>Arden Hills’ February materials say the commission recommended that member cities refer broadband construction inquiries to NSCC for franchise discussions. This account comes from the city’s records. We have yet to review the commission’s own meeting minutes.</p>
+      <p>Read the recitals in <SourceLink source="S3" document="resolution" /> and the <SourceLink source="S3" document="memo" />.</p>
+    </li>
+    <li class="space-y-3 py-6">
+      <h2><time class="eyebrow mb-2 block text-sea" datetime="2026-01-12">January 12, 2026</time>Staff identify Gateway’s application</h2>
+      <p>Staff reported inquiries from Intrepid Fiber, Lumen/AT&amp;T and Gateway Fiber. The only home-fiber application identified was Gateway’s, for Karth Lake and nearby northeastern neighborhoods. Public Works wanted to coordinate installation with the 2026 pavement program. The proposed process kept the city’s usual permitting, restoration, inspection and coordination steps after franchise clearance.</p>
+      <p>At the work session, council members discussed potential advantages for providers, affordability and revenue for existing services. Mayor David Grant directed staff to proceed after noting no opposition.</p>
+      <p>Read the <SourceLink source="S1" document="memo" /> and <SourceLink source="S2" document="minutes" />.</p>
+    </li>
+    <li class="space-y-3 py-6">
+      <h2><time class="eyebrow mb-2 block text-sea" datetime="2026-02-09">February 9, 2026</time>Council adopts Resolution 2026-007</h2>
+      <p>The council adopted the resolution as item 8K in a 5–0 consent-calendar vote. The packet copy delegates broadband franchising authority to NSCC and directs staff to require a franchise before issuing city permits for fiber construction in public rights-of-way. The sample letter describes deferring permit action until franchising is complete.</p>
+      <p>Read the <SourceLink source="S4" document="minutes" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S3" document="letter" />.</p>
+    </li>
+    <li class="space-y-3 py-6">
+      <h2><time class="eyebrow mb-2 block text-sea" datetime="2026-04-13">April 13, 2026</time>Engineer cites franchise requirement in road project discussion</h2>
+      <p>Councilmember Emily Rousseau asked whether Gateway’s installation could be coordinated with the pavement and utility project. Engineer Fisher said he understood there was interest and that a franchise agreement would have to be in place first. Councilmember Kurt Weber relayed the commission attorney’s view that the requirement was unlikely to be reducing provider interest.</p>
+      <p>Read the <SourceLink source="S5" document="minutes" />.</p>
+    </li>
+    <li class="space-y-3 py-6">
+      <h2><time class="eyebrow mb-2 block text-sea" datetime="2026-07-13">July 13, 2026</time>Council discusses coverage, costs and legal uncertainty</h2>
+      <p>Bradley used the Woodbury agreement with Intrepid to explain how a franchise could address citywide coverage, service protections and payment for use of public rights-of-way. Council members discussed underserved neighborhoods, customer service, construction restoration and legal uncertainty.</p>
+      <p>Bradley described declining cable and public-access television revenue. Rousseau estimated about $27,000 a year in potential broadband franchise revenue, excluding multifamily housing. Bradley characterized the figure as a guess. An executed Gateway franchise and its financial terms remain unverified.</p>
+      <p>Read the <SourceLink source="S6" document="minutes" />.</p>
+    </li>
+  </ol>
 </SectionLayout>
