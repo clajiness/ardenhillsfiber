@@ -1,4 +1,5 @@
 ---
+import DocumentCheck from '../components/DocumentCheck.astro';
 import InjunctionExplainer from '../components/InjunctionExplainer.astro';
 import RegionalComparison from '../components/RegionalComparison.astro';
 import ReportingStatus from '../components/ReportingStatus.astro';
@@ -6,9 +7,10 @@ import SourceLink from '../components/SourceLink.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 ---
 
-<SectionLayout title="The Issues" description="How the Blaine injunction, municipal franchise requirements and a federal proposal relate to fiber permitting in Arden Hills.">
+<SectionLayout title="The Issues" description="Compare the memos, Minnesota statutes and city records behind Arden Hills’ fiber franchise requirement, alongside the Blaine injunction and related developments.">
   <div slot="feature" class="reading-column mt-8 max-w-none space-y-9 sm:mt-10 sm:space-y-12">
     <div class="max-w-2xl"><ReportingStatus /></div>
+    <DocumentCheck />
     <InjunctionExplainer />
     <RegionalComparison />
   </div>
