@@ -14,7 +14,7 @@ const sections = [
 ];
 ---
 
-<BaseLayout description="Independent reporting on Arden Hills fiber permits, the temporary court order in Blaine and related regional developments.">
+<BaseLayout description="Independent reporting on Arden Hills fiber permits, including a side-by-side check of the records behind the city’s franchise requirement.">
   <div class="site-width">
     <section class="grid items-center gap-7 border-b border-rule py-9 sm:gap-9 sm:py-12 lg:grid-cols-[1.4fr_1fr] lg:gap-12 lg:py-16" aria-labelledby="home-title">
       <div>
@@ -29,6 +29,15 @@ const sections = [
         </a>
       </div>
       <FiberIllustration />
+    </section>
+
+    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="document-check-lead">
+      <p class="eyebrow mb-3 text-sea">Document check</p>
+      <h2 id="document-check-lead" class="home-section-title">How a legal interpretation became a city requirement</h2>
+      <div class="reading-column mt-5">
+        <p>Commission counsel called the cable classification “more likely.” City staff wrote “is considered.” The February resolution packet kept “likely” while directing staff to require a franchise before issuing fiber construction permits. Compare the <SourceLink source="S1" document="counsel" />, <SourceLink source="S3" document="memo" /> and <SourceLink source="S3" document="resolution" />.</p>
+        <p><a href="/issues/#document-check">See the records side by side and what the wording changes mean</a>.</p>
+      </div>
     </section>
 
     <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="latest-development">

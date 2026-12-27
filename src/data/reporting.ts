@@ -16,6 +16,7 @@ export const sources = {
     note: 'City of Arden Hills. Approved February 9. Item 3C records the council discussion and the mayor’s direction to staff.',
     links: {
       minutes: { label: 'January work session minutes, item 3C, pp. 4–5 (PDF)', href: `${cityRecords}/Item/13324?fileID=21850#page=4` },
+      fees: { label: 'January work session minutes, fees and competition, p. 5 (PDF)', href: `${cityRecords}/Item/13324?fileID=21850#page=5` },
     },
   },
   S3: {
@@ -101,6 +102,28 @@ export const sources = {
     note: 'WC Docket 25-253. The FCC adopted the notice June 25, 2026, and released it June 26. The Federal Register published the summary August 7 as a proposed rule at 91 FR 51121–51138.',
     links: {
       notice: { label: 'August 7 Federal Register summary of FCC 26-40', href: 'https://www.govinfo.gov/content/pkg/FR-2026-08-07/html/2026-16196.htm' },
+    },
+  },
+  S14: {
+    title: 'November 30, 2015 Arden Hills staff memorandum on the CenturyLink cable franchise',
+    note: 'Consent item 6J. Pages 3–4 describe the existing phone and internet network, the proposed cable buildout and its market threshold, and the negotiated 5% franchise fee.',
+    links: {
+      memo: { label: 'November 30, 2015 CenturyLink staff memo, pp. 3–4 (PDF)', href: 'https://cityofardenhills.org/AgendaCenter/ViewFile/Item/2316?fileID=4216#page=3' },
+    },
+  },
+  S15: {
+    title: 'March 2016 Arden Hills Notes on approval of the CenturyLink franchise',
+    note: 'The city newsletter reports the November 30, 2015 approval and describes CenturyLink adding video service to its existing phone and internet offerings.',
+    links: {
+      newsletter: { label: 'March 2016 Arden Hills Notes, p. 4 (PDF)', href: 'https://www.cityofardenhills.org/DocumentCenter/View/1516/March-2016-Arden-Hills-Notes-Newsletter-PDF?bidId=#page=4' },
+    },
+  },
+  S16: {
+    title: 'Ordinance 2015-008, October council packet version',
+    note: 'The proposed cable television ordinance defines the gross revenue base and allocation for discounted bundles in § 1.2(m) and the franchise fee in § 8.3(a). This is the agenda-packet text. The signed final text and any current applicability remain unverified.',
+    links: {
+      revenue: { label: 'Ordinance 2015-008 packet copy, revenue definition, printed pp. 3–4 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=7` },
+      fee: { label: 'Ordinance 2015-008 packet copy, franchise fee, printed p. 22 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=26` },
     },
   },
 };
