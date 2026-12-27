@@ -5,7 +5,7 @@ import TimelineEvent from '../components/TimelineEvent.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 ---
 
-<SectionLayout title="Timeline" description="How Arden Hills moved from a fiber permit application to a franchise requirement, as documented in city records.">
+<SectionLayout title="Timeline" description="Arden Hills fiber decisions and related developments in Maple Grove, Blaine and at the FCC.">
   <ReportingStatus />
   <ol class="mt-7" role="list">
     <TimelineEvent date="2025-10-29" dateLabel="October 29, 2025" headline="Commission attorney outlines a franchise approach">
@@ -33,9 +33,19 @@ import SectionLayout from '../layouts/SectionLayout.astro';
       <p class="text-sm">Read the <SourceLink source="S4" document="minutes" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S3" document="letter" />.</p>
     </TimelineEvent>
 
+    <TimelineEvent date="2026-03-16" dateLabel="March 16, 2026" headline="Maple Grove council adopts Ordinance 26-04" jurisdiction="Regional · Maple Grove">
+      <p>The 5–0 consent-calendar vote included Ordinance 26-04. Its unsigned packet copy requires broadband-only providers to obtain a franchise through the Northwest Suburbs Cable Communications Commission before a right-of-way permit application is complete. The effective date and later code history remain unverified.</p>
+      <p class="text-sm">Read <SourceLink source="S12" document="minutes" /> and <SourceLink source="S12" document="ordinance" />.</p>
+    </TimelineEvent>
+
     <TimelineEvent date="2026-04-13" dateLabel="April 13, 2026" headline="Engineer cites franchise requirement in road project discussion">
       <p>Councilmember Emily Rousseau asked if Gateway’s installation could be coordinated with the pavement and utility project. Engineer Fisher said he understood there was interest and that a franchise agreement would have to be in place first. Councilmember Kurt Weber relayed the commission attorney’s view that the requirement was unlikely to be reducing provider interest.</p>
       <p class="text-sm">Read the <SourceLink source="S5" document="minutes" />.</p>
+    </TimelineEvent>
+
+    <TimelineEvent date="2026-06-25" dateLabel="June 25, 2026" headline="FCC adopts a notice proposing wireline deployment rules" jurisdiction="Federal · FCC">
+      <p>The notice, released June 26 and summarized in the Federal Register August 7, proposes a rebuttable presumption for covered authorizations that take longer than 120 days to process, along with restrictions on fees and added requirements. It is a national proposal in WC Docket 25-253. It gives no automatic approval or decision on Gateway’s permits.</p>
+      <p class="text-sm">Read the <SourceLink source="S13" document="notice" />.</p>
     </TimelineEvent>
 
     <TimelineEvent date="2026-07-13" dateLabel="July 13, 2026" headline="Council discusses coverage, costs and legal uncertainty">
@@ -47,6 +57,11 @@ import SectionLayout from '../layouts/SectionLayout.astro';
       </p>
       <p>An executed Gateway franchise and its financial terms remain unverified.</p>
       <p class="text-sm">Read the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S6" document="revenue" />.</p>
+    </TimelineEvent>
+
+    <TimelineEvent id="november-injunction" date="2026-11-09" dateLabel="November 9, 2026" headline="Minnesota court grants Gateway temporary relief in Blaine" jurisdiction="Regional · Blaine" milestone>
+      <p>Anoka County District Court found Gateway likely to qualify as a telecommunications right-of-way user and barred Blaine and the North Metro Telecommunications Commission from using the disputed cable-franchise prerequisite to block ordinary permit review during the relief period. The preliminary order approved no permits and directed no action by Arden Hills or its commission. Later docket activity remains unverified.</p>
+      <p class="text-sm">See the <a href="/issues/#injunction">injunction explainer</a> and the November 9 order, pp. 9–11 and 14–15. <SourceLink source="S11" document="order" />.</p>
     </TimelineEvent>
   </ol>
 </SectionLayout>

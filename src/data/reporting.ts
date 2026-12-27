@@ -79,4 +79,28 @@ export const sources = {
       statement: { label: 'Bradley Werner’s statement in the related federal dispute', href: 'https://bradleywerner.com/2026/05/12/local-governments-stand-up-to-unsupported-claims/' },
     },
   },
+  S11: {
+    title: 'November 9, 2026 order granting a temporary injunction in the Blaine case',
+    note: 'Gateway Infrastructure, LLC d/b/a Gateway Fiber v. City of Blaine, Minnesota, and North Metro Telecommunications Commission. Anoka County District Court, Tenth Judicial District, case 02-CV-26-7043, Judge Jennifer D. Peterson. In Minnesota Court Records Online (MCRO) Document Search, enter 02-CV-26-7043 and select Find Documents. In the results, open Order-Other filed November 9, 2026, at docket index #37. That entry contains the 15-page signed injunction. Index #38 is the separate notice of filing. See pp. 1–4 (¶¶ 1–11) for preliminary facts, pp. 7–8 (¶¶ 20–29) for harms and retained authority, pp. 9–11 (¶¶ 30–41) for legal reasoning, and pp. 14–15 (operative ¶¶ 1–3) for the court’s directives. Later docket activity remains unverified.',
+    links: {
+      order: { label: 'MCRO document search for case 02-CV-26-7043, index #37', href: 'https://publicaccess.courts.state.mn.us/DocumentSearch/' },
+    },
+  },
+  S12: {
+    title: 'Maple Grove City Council records for Ordinance 26-04',
+    note: 'The March 16, 2026 minutes record the 5–0 consent-calendar vote on item R, and the April 6 minutes record approval of those minutes. The staff form lists March 13, but the meeting and vote took place March 16. The ordinance in the packet is unsigned. Its effective date and later code history remain unverified.',
+    links: {
+      minutes: { label: 'Maple Grove’s March 16 minutes, p. 5 (PDF)', href: 'https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Minutes/_03162026-862#page=5' },
+      approval: { label: 'Maple Grove’s April 6 minutes, pp. 2 and 6 (PDF)', href: 'https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Minutes/_04062026-866#page=2' },
+      ordinance: { label: 'Ordinance 26-04, packet copy, §§ 28-78 and 28-88 (PDF)', href: 'https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/9908?fileID=29031#page=1' },
+      staff: { label: 'Maple Grove staff action form for Ordinance 26-04 (PDF)', href: 'https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/9908?fileID=29030#page=1' },
+    },
+  },
+  S13: {
+    title: 'FCC 26-40, proposed wireline deployment rules',
+    note: 'WC Docket 25-253. The FCC adopted the notice June 25, 2026, and released it June 26. The Federal Register published the summary August 7 as a proposed rule at 91 FR 51121–51138.',
+    links: {
+      notice: { label: 'August 7 Federal Register summary of FCC 26-40', href: 'https://www.govinfo.gov/content/pkg/FR-2026-08-07/html/2026-16196.htm' },
+    },
+  },
 };

@@ -3,17 +3,20 @@ interface Props {
   date: string;
   dateLabel: string;
   headline: string;
+  jurisdiction?: string;
+  id?: string;
   milestone?: boolean;
 }
 
-const { date, dateLabel, headline, milestone = false } = Astro.props;
+const { date, dateLabel, headline, jurisdiction, id, milestone = false } = Astro.props;
 ---
 
-<li class:list={['timeline-event', { milestone }]}>
+<li id={id} class:list={['timeline-event', { milestone }]}>
   <span class="timeline-rail" aria-hidden="true"></span>
   <time class="eyebrow text-sea" datetime={date}>{dateLabel}</time>
   <div class="event-card space-y-3">
-    <h2>{headline}</h2>
+    {jurisdiction && <span class="eyebrow inline-block border border-rule bg-paper px-2 py-1 text-sea">{jurisdiction}</span>}
+    <h2 class="mt-0">{headline}</h2>
     <slot />
   </div>
 </li>

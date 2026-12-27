@@ -1,11 +1,31 @@
 ---
+import InjunctionExplainer from '../components/InjunctionExplainer.astro';
+import RegionalComparison from '../components/RegionalComparison.astro';
 import ReportingStatus from '../components/ReportingStatus.astro';
 import SourceLink from '../components/SourceLink.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 ---
 
-<SectionLayout title="The Issues" description="What the franchise requirement could mean for construction, neighborhood coverage, service and costs.">
-  <ReportingStatus />
+<SectionLayout title="The Issues" description="How the Blaine injunction, municipal franchise requirements and a federal proposal relate to fiber permitting in Arden Hills.">
+  <div slot="feature" class="reading-column mt-8 max-w-none space-y-9 sm:mt-10 sm:space-y-12">
+    <div class="max-w-2xl"><ReportingStatus /></div>
+    <InjunctionExplainer />
+    <RegionalComparison />
+  </div>
+
+  <h2 id="blaine-reasoning">Why the court granted temporary relief</h2>
+  <p>The court’s preliminary findings describe more than 100 permit packages issued in Blaine since September 2023 without a cable franchise. Gateway’s operating network passed 11,208 locations, and its planned expansion would pass about 3,400 more homes and businesses. These are measures of network reach and planned reach. The order gives no count of subscribers from those figures. See the November 9 order, ¶¶ 3, 6, 15 and 26. <SourceLink source="S11" document="order" />.</p>
+  <p>The court found Gateway likely to qualify as a telecommunications right-of-way user under Chapter 237 because its facilities carry voice and data. The court reasoned that Gateway’s Blaine network did not perform the functions involving receipt, amplification and distribution of broadcast-type programming required by the Chapter 238 cable definition. Gateway’s state authority to offer local niche services supported that preliminary conclusion without settling it. See the November 9 order, pp. 9–11, ¶¶ 30–41, and <a href="/sources/#s7">the Minnesota statutes at issue</a>. <SourceLink source="S11" document="order" />.</p>
+  <p>Arden Hills adopted a similar prerequisite before issuance of fiber construction permits. The Blaine court’s reasoning bears on the same state-law question, while the relief applies to Gateway and the named defendants. Gateway’s current Arden Hills permit status and service date remain unverified. See <SourceLink source="S3" document="resolution" />, the <SourceLink source="S4" document="minutes" /> and the <a href="/sources/#s11">November 9 order, pp. 14–15</a>.</p>
+
+  <h2 id="maple-grove">How Maple Grove adopted its requirement</h2>
+  <p>Maple Grove’s March 16 consent-calendar vote included Ordinance 26-04. The unsigned packet copy defines broadband-only consumer service with a minimum of 25 Mbps download and 3 Mbps upload. It requires a franchise through the Northwest Suburbs Cable Communications Commission for a complete right-of-way permit application from a covered provider. The April 6 minutes record approval of the March 16 minutes. See <SourceLink source="S12" document="minutes" />, the <SourceLink source="S12" document="ordinance" /> and the <SourceLink source="S12" document="approval" />.</p>
+  <p>The staff action form says the March 2 work session led to the amendment and discusses declining cable franchise revenue that supports CCX Media. See the <SourceLink source="S12" document="staff" />.</p>
+
+  <h2 id="fcc-proposal">The FCC’s separate wireline proposal</h2>
+  <p>The FCC adopted a notice of proposed rulemaking on June 25, 2026, released it June 26 and published a summary August 7. The proposal would create a rebuttable presumption that a state or local government effectively prohibited covered wireline service or deployment if it failed to process a covered authorization within 120 days. It would allow the government to rebut that presumption. No automatic permit approval is proposed. See the <SourceLink source="S13" document="notice" />.</p>
+  <p>The national proposal also seeks comment on limiting fees to a reasonable approximation of direct right-of-way management costs, setting presumptively compliant fee levels, counting in-kind contributions toward those limits and restricting added requirements based on other potential uses of the infrastructure. Any effect in Arden Hills would depend on the text and legal scope of a final rule. A later final rule and its application to Gateway remain unverified in this reporting. See the <SourceLink source="S13" document="notice" />.</p>
+
   <h2 id="permits">Construction permits and franchise agreements</h2>
   <p>A right-of-way permit governs physical work in public spaces such as streets and utility easements. Arden Hills staff described using the ordinary permit process to coordinate work, require restoration and inspect construction. A franchise is a broader agreement that can set obligations for coverage, customer service, payment and enforcement. Read the <SourceLink source="S1" document="memo" /> and <SourceLink source="S7" document="definitions" />.</p>
   <p>The February resolution puts the franchise step before the city issues a construction permit. The January staff memo envisioned keeping the ordinary permitting protections after franchise clearance. Read <SourceLink source="S3" document="resolution" /> and the <SourceLink source="S3" document="letter" />.</p>
@@ -21,5 +41,5 @@ import SectionLayout from '../layouts/SectionLayout.astro';
   <h2 id="legal">Which Minnesota law applies?</h2>
   <p>Minnesota’s definition of a telecommunications right-of-way user includes people or companies that own or control facilities carrying voice or data in public rights-of-way, or seek to do so. It generally excludes cable communications systems regulated under Chapter 238. State law allows local governments to regulate construction and recover qualifying management costs, and bars them from requiring a franchise from qualifying telecommunications right-of-way users. See <SourceLink source="S7" document="definitions" />, <SourceLink source="S7" document="permits" /> and <SourceLink source="S7" document="cable" />.</p>
   <p>The dispute is whether an internet-only network such as Gateway’s falls under the cable communications framework. The city’s resolution and commission counsel rely on that framework. Gateway’s public petition argues that cable television rules should not apply to its internet-only service. Those are disputed interpretations. Read <SourceLink source="S3" document="resolution" />, the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S9" document="petition" />.</p>
-  <p>Bradley also defended the state-law basis for franchising on behalf of other local governments in a related federal proceeding. The applicability of any court or federal agency decision to Arden Hills remains unverified in this coverage. Read <SourceLink source="S10" document="statement" />.</p>
+  <p>Bradley also defended the state-law basis for franchising on behalf of other local governments in a related federal proceeding. The original filings in Gateway’s separate FCC proceeding and any resulting disposition remain unverified in this coverage. Read <SourceLink source="S10" document="statement" /> for counsel’s position.</p>
 </SectionLayout>
