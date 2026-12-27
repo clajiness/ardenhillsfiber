@@ -1,16 +1,29 @@
 ---
 import ReportingStatus from '../components/ReportingStatus.astro';
+import SourceLink from '../components/SourceLink.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 ---
 
-<SectionLayout title="FAQ" description="Common questions about Arden Hills Fiber and its coverage.">
-  <ReportingStatus>
-    Questions about the deployment will be added as verified information becomes available.
-  </ReportingStatus>
-  <h2>Who runs Arden Hills Fiber?</h2>
-  <p>Arden Hills residents run the site independently of the City of Arden Hills and internet service providers.</p>
-  <h2>What will the site cover?</h2>
-  <p>The site will document the rollout through a <a href="/timeline/">timeline of events</a> and reporting on <a href="/issues/">questions that affect residents</a>.</p>
-  <h2>Where will I find supporting documents?</h2>
-  <p>Reporting will link directly to supporting records. The <a href="/sources/">source index</a> will collect those links in one place.</p>
+<SectionLayout title="FAQ" description="Answers about Gateway’s application, the city’s franchise requirement and what residents can learn from the public record.">
+  <ReportingStatus />
+  <h2>Did Gateway apply to build fiber in Arden Hills?</h2>
+  <p>Yes. City staff reported an application for the Karth Lake area and nearby northeastern neighborhoods in January 2026. The full application, exact project area and current permit status remain unverified. Read the <SourceLink source="S1" document="memo" />.</p>
+
+  <h2>Did the City Council vote on the franchise requirement?</h2>
+  <p>Yes. Resolution 2026-007 was item 8K on the consent calendar, which the council approved 5–0 on February 9, 2026. Read the <SourceLink source="S4" document="minutes" /> and the <SourceLink source="S3" document="resolution" />.</p>
+
+  <h2>Did the city ban fiber?</h2>
+  <p>The resolution requires providers to obtain a franchise before the city issues permits for fiber construction in public rights-of-way. The current status of a particular project depends on its permit record. Read <SourceLink source="S3" document="resolution" />.</p>
+
+  <h2>Who is NSCC?</h2>
+  <p>The North Suburban Communications Commission is a joint-powers organization of nine cities, including Arden Hills. It administers the cable franchise agreement. In February 2026 Arden Hills delegated broadband franchising authority to the commission. NineNorth is the public-access media operation of the related North Suburban Access Corporation. Read <SourceLink source="S8" document="governance" /> and <SourceLink source="S3" document="resolution" />.</p>
+
+  <h2>Will residents pay 5% more?</h2>
+  <p>That remains unknown. Five percent of gross revenue was a term of the Woodbury agreement described by Arden Hills staff. The records reviewed leave open whether Gateway would pay a fee in Arden Hills and whether any fee would affect residents’ bills. Read the <SourceLink source="S1" document="memo" /> and <SourceLink source="S6" document="minutes" />.</p>
+
+  <h2>When will Gateway service be available?</h2>
+  <p>The public records reviewed for this release give no verified construction or service date. The <a href="/timeline/">timeline of city decisions</a> shows where the application and road-work discussion appear in the record.</p>
+
+  <h2>Is Arden Hills Fiber affiliated with Gateway?</h2>
+  <p>Arden Hills Fiber is a <a href="/about/">resident-run project</a> independent of Gateway, other internet providers, the city and the commission.</p>
 </SectionLayout>

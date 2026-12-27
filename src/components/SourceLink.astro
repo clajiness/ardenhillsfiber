@@ -1,0 +1,14 @@
+---
+import { sources } from '../data/reporting';
+
+type Source = keyof typeof sources;
+type Props = {
+  [Id in Source]: { source: Id; document: keyof (typeof sources)[Id]['links'] };
+}[Source];
+
+const { source, document } = Astro.props;
+const links: Record<string, { label: string; href: string }> = sources[source].links;
+const { label, href } = links[document];
+---
+
+<a href={href}><slot>{label}</slot></a>
