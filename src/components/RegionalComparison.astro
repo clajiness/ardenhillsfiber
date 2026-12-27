@@ -1,0 +1,119 @@
+---
+import { sources } from '../data/reporting';
+
+const cities = [
+  {
+    name: 'Arden Hills',
+    date: '2026-02-09',
+    dateLabel: 'February 9, 2026',
+    action: '5–0 consent-calendar vote',
+    permit: 'Resolution 2026-007 directs staff to require a franchise before the city issues fiber construction permits in public rights-of-way.',
+    commission: 'North Suburban Communications Commission (NSCC)',
+    limits: 'Gateway’s current Arden Hills application status remains unverified.',
+    links: [sources.S3.links.resolution, sources.S4.links.minutes],
+  },
+  {
+    name: 'Maple Grove',
+    date: '2026-03-16',
+    dateLabel: 'March 16, 2026',
+    action: '5–0 consent-calendar vote',
+    permit: 'Under the packet text of Ordinance 26-04, broadband-only providers need a franchise before the city considers a right-of-way application complete.',
+    commission: 'Northwest Suburbs Cable Communications Commission (NWSCCC)',
+    limits: 'The effective date, later code history and any current permit disposition remain unverified.',
+    links: [sources.S12.links.ordinance, sources.S12.links.minutes],
+  },
+  {
+    name: 'Blaine',
+    date: '2026-11-09',
+    dateLabel: 'November 9, 2026',
+    action: 'Temporary injunction granted',
+    permit: 'The order bars the named defendants from making the disputed cable franchise a condition of ordinary permit review for Gateway during the relief period.',
+    commission: 'North Metro Telecommunications Commission (NMTC)',
+    limits: 'The order is temporary and party-specific. It includes a conditional 5% franchise fee. Later docket activity remains unverified.',
+    links: [sources.S11.links.order],
+    locator: 'Order, pp. 14–15.',
+  },
+];
+---
+
+<figure aria-labelledby="regional-comparison">
+  <h2 id="regional-comparison">How three cities handled fiber permits</h2>
+  <p class="mt-3 max-w-2xl">Each city works with a different commission. The Blaine order preserved ordinary municipal permit requirements.</p>
+  <div class="city-grid mt-5">
+    {cities.map((city) => (
+      <article class="city-card border border-rule border-t-2 border-t-sea bg-surface text-base">
+        <header class="bg-wash px-4 py-4 sm:px-5">
+          <h3 class="font-editorial text-2xl leading-tight text-ink">{city.name}</h3>
+          <time class="eyebrow mt-2 block text-sea" datetime={city.date}>{city.dateLabel}</time>
+          <p class="mt-1 font-semibold text-ink">{city.action}</p>
+        </header>
+        <dl class="city-details">
+          <div>
+            <dt>How the franchise affects permits</dt>
+            <dd>{city.permit}</dd>
+          </div>
+          <div>
+            <dt>Commission</dt>
+            <dd>{city.commission}</dd>
+          </div>
+          <div>
+            <dt>Limits of this record</dt>
+            <dd>{city.limits}</dd>
+          </div>
+        </dl>
+        <div class="space-y-1 border-t border-rule px-4 py-3 text-sm sm:px-5">
+          {city.locator && <p>{city.locator}</p>}
+          {city.links.map(({ href, label }) => <p><a href={href}>{label}</a></p>)}
+        </div>
+      </article>
+    ))}
+  </div>
+  <figcaption class="mt-3 max-w-2xl text-sm">The comparison describes the actions taken on these dates. See the <a href="/sources/#outstanding-records">outstanding records</a> for what remains unverified.</figcaption>
+</figure>
+
+<style>
+  .city-grid {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .city-details > div {
+    padding: 0.75rem 1rem;
+  }
+
+  .city-details > div + div {
+    border-block-start: 1px solid var(--color-rule);
+  }
+
+  dt {
+    margin-block-end: 0.25rem;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+
+  @media (min-width: 48rem) {
+    .city-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      row-gap: 0;
+    }
+
+    .city-card,
+    .city-details {
+      display: grid;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+    }
+
+    .city-card {
+      grid-row: span 5;
+    }
+
+    .city-details {
+      grid-row: span 3;
+    }
+
+    .city-details > div {
+      padding-inline: 1.25rem;
+    }
+  }
+</style>

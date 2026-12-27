@@ -15,6 +15,7 @@ const { title, description } = Astro.props;
       <h1 class="section-title">{title}</h1>
       <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{description}</p>
     </header>
+    <slot name="feature" />
     <div class="reading-column mt-8 sm:mt-10">
       <slot />
     </div>
