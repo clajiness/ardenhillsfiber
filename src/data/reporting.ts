@@ -1,6 +1,7 @@
 const cityRecords = 'https://www.cityofardenhills.org/AgendaCenter/ViewFile';
 const januaryPacket = `${cityRecords}/Agenda/_01122026-1396?MOBILE=ON&packet=true`;
 const statute = 'https://www.revisor.mn.gov/statutes/cite';
+const cityArchive = 'https://miweblink2.metro-inet.us/AHPublic/DocView.aspx';
 
 export const sources = {
   S1: {
@@ -21,12 +22,14 @@ export const sources = {
     },
   },
   S3: {
-    title: 'February 9, 2026 City Council agenda materials',
-    note: 'City of Arden Hills. Consent item 8K includes the staff recommendation, the unsigned packet copy of Resolution 2026-007 and a sample letter. The sample illustrates the intended process. It does not establish that a letter was sent to Gateway.',
+    title: 'February 9, 2026 City Council packet and executed Resolution 2026-007',
+    note: 'City of Arden Hills. Consent item 8K includes the staff recommendation, the unsigned packet copy of Resolution 2026-007 and a sample letter. The sample illustrates the intended process. The approved minutes (S4) document the vote. The executed two-page resolution is filed separately in the city’s public Laserfiche archive as entry 464334. It retains the qualifier on p. 1 and the directive in item 3 on p. 2. The records reviewed here do not show that the sample letter was sent to Gateway.',
     links: {
       memo: { label: 'February staff memo, item 8K (PDF)', href: `${cityRecords}/Item/13336?fileID=21878` },
       resolution: { label: 'Resolution 2026-007, council packet copy (PDF)', href: `${cityRecords}/Item/13336?fileID=21879` },
+      signed: { label: 'Signed Resolution 2026-007, Laserfiche entry 464334, pp. 1–2', href: `${cityArchive}?id=464334&dbid=0&repo=ArdenHills` },
       letter: { label: 'Sample permit-deferral letter, attachment B (PDF)', href: `${cityRecords}/Item/13336?fileID=21880` },
+      archive: { label: 'Arden Hills official Laserfiche archive', href: 'https://miweblink2.metro-inet.us/ahpublic/Welcome.aspx' },
     },
   },
   S4: {
@@ -83,7 +86,7 @@ export const sources = {
   },
   S11: {
     title: 'November 9, 2026 order granting a temporary injunction in the Blaine case',
-    note: 'Gateway Infrastructure, LLC d/b/a Gateway Fiber v. City of Blaine, Minnesota, and North Metro Telecommunications Commission. Anoka County District Court, Tenth Judicial District, case 02-CV-26-7043, Judge Jennifer D. Peterson. In Minnesota Court Records Online (MCRO) Document Search, enter 02-CV-26-7043 and select Find Documents. In the results, open Order-Other filed November 9, 2026, at docket index #37. That entry contains the 15-page signed injunction. Index #38 is the separate notice of filing. See pp. 1–4 (¶¶ 1–11) for preliminary facts, pp. 7–8 (¶¶ 20–29) for harms and retained authority, pp. 9–11 (¶¶ 30–41) for legal reasoning, and pp. 14–15 (operative ¶¶ 1–3) for the court’s directives. Later docket activity remains unverified.',
+    note: 'Gateway Infrastructure, LLC d/b/a Gateway Fiber v. City of Blaine, Minnesota, and North Metro Telecommunications Commission. Anoka County District Court, Tenth Judicial District, case 02-CV-26-7043. In Minnesota Court Records Online (MCRO) Document Search, enter 02-CV-26-7043 and select Find Documents. In the results, open Order-Other filed November 9, 2026, at docket index #37. That entry contains the 15-page signed injunction. Index #38 is the separate notice of filing. See pp. 1–4 (¶¶ 1–11) for preliminary facts, pp. 7–8 (¶¶ 20–29) for harms and retained authority, pp. 9–11 (¶¶ 30–41) for legal reasoning, and pp. 14–15 (operative ¶¶ 1–3) for the court’s directives. I have not independently confirmed who signed the order or whether there has been later docket activity.',
     links: {
       order: { label: 'MCRO document search for case 02-CV-26-7043, index #37', href: 'https://publicaccess.courts.state.mn.us/DocumentSearch/' },
     },
@@ -102,6 +105,7 @@ export const sources = {
     title: 'FCC 26-40, proposed wireline deployment rules',
     note: 'WC Docket 25-253. The FCC adopted the notice June 25, 2026, and released it June 26. The Federal Register published the summary August 7 as a proposed rule at 91 FR 51121–51138.',
     links: {
+      proposal: { label: 'FCC 26-40, full proposed rule (PDF)', href: 'https://docs.fcc.gov/public/attachments/FCC-26-40A1.pdf' },
       notice: { label: 'August 7 Federal Register summary of FCC 26-40', href: 'https://www.govinfo.gov/content/pkg/FR-2026-08-07/html/2026-16196.htm' },
     },
   },
@@ -114,18 +118,20 @@ export const sources = {
     },
   },
   S15: {
-    title: 'March 2016 Arden Hills Notes on approval of the CenturyLink franchise',
-    note: 'The city newsletter reports the November 30, 2015 approval and describes CenturyLink adding video service to its existing phone and internet offerings.',
+    title: 'November 30, 2015 CenturyLink vote and March 2016 city newsletter',
+    note: 'The approved minutes record the vote (3–0) and discuss the company’s existing internet service. The city’s March 2016 newsletter describes CenturyLink adding video to its existing phone and internet offerings. The city archive carries the March issue as entry 342472.',
     links: {
-      newsletter: { label: 'March 2016 Arden Hills Notes, p. 4 (PDF)', href: 'https://www.cityofardenhills.org/DocumentCenter/View/1516/March-2016-Arden-Hills-Notes-Newsletter-PDF?bidId=#page=4' },
+      minutes: { label: 'Approved November 30, 2015 minutes, pp. 4–5, Laserfiche entry 340907', href: `${cityArchive}?id=340907&dbid=0&repo=ArdenHills` },
+      newsletter: { label: 'March 2016 Arden Hills Notes, p. 4, Laserfiche entry 342472', href: `${cityArchive}?id=342472&dbid=0&repo=ArdenHills` },
     },
   },
   S16: {
-    title: 'Ordinance 2015-008, October council packet version',
-    note: 'The proposed cable television ordinance defines the gross revenue base and allocation for discounted bundles in § 1.2(m) and the franchise fee in § 8.3(a). This is the agenda-packet text. The signed final text and any current applicability remain unverified.',
+    title: 'CenturyLink cable ordinance 2015-008, packet text and signed copy',
+    note: 'The proposed cable television ordinance defines the gross revenue base and allocation for discounted bundles in § 1.2(m) and the franchise fee in § 8.3(a). The signed archive copy confirms adoption on November 30 and provider acceptance dated December 16, 2015 (printed p. 36, viewer p. 40). The signed text also provides for a 5% franchise fee in § 8.3(a). Later changes, termination and current applicability are unverified.',
     links: {
       revenue: { label: 'Ordinance 2015-008 packet copy, revenue definition, printed pp. 3–4 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=7` },
       fee: { label: 'Ordinance 2015-008 packet copy, franchise fee, printed p. 22 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=26` },
+      signed: { label: 'Signed CenturyLink ordinance, Laserfiche entry 340921, signature page 40', href: `${cityArchive}?id=340921&dbid=0&repo=ArdenHills` },
       construction: { label: 'Ordinance 2015-008 packet copy, permits and restoration, § 3 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=15` },
     },
   },
@@ -168,10 +174,11 @@ export const sources = {
   },
   S21: {
     title: 'Comcast cable franchise renewal and extension records',
-    note: 'The 2017 staff summary describes the cable terms. The June 23, 2025 council voted 3–0 to adopt Ordinance 2025-002. The packet text provides for extension through June 30, 2032 subject to Comcast’s written acceptance. The executed extension and 2018 commitments letter remain unverified.',
+    note: 'The 2017 staff summary describes the cable terms. The June 23, 2025 council voted 3–0 to adopt Ordinance 2025-002. The packet text provides for extension through June 30, 2032 subject to Comcast’s written acceptance. The archive copy has the city signatures and a June 26, 2025 publication notation. Comcast’s signature and date lines are blank in that copy. A separate written acceptance and the 2018 commitments letter remain unverified.',
     links: {
       terms: { label: '2017 Comcast cable franchise staff summary, pp. 1–3 (PDF)', href: `${cityRecords}/Item/12594?fileID=20997#page=1` },
       extension: { label: 'Ordinance 2025-002, extension packet text (PDF)', href: 'https://www.cityofardenhills.org/DocumentCenter/View/6585#page=1' },
+      adopted: { label: 'City-signed Comcast extension ordinance, Laserfiche entry 455941, pp. 1–2', href: `${cityArchive}?id=455941&dbid=0&repo=ArdenHills` },
       vote: { label: 'June 23, 2025 council minutes, extension vote, p. 5 (PDF)', href: `${cityRecords}/Item/12755?fileID=21119#page=5` },
     },
   },
@@ -181,6 +188,35 @@ export const sources = {
     links: {
       lumen: { label: 'Lumen’s February 2 closing announcement', href: 'https://ir.lumen.com/news/news-details/2026/Lumen-Completes-Sale-of-Consumer-Fiber-to-the-Home-Business-to-ATT/default.aspx' },
       att: { label: 'AT&T’s February 2 closing announcement', href: 'https://about.att.com/story/2026/att-lumen-deal-close.html' },
+    },
+  },
+  S23: {
+    title: 'FCC public notice and docket records for the Maple Grove petition',
+    note: 'DA 26-689, released July 8, 2026, p. 1 and n. 2. The notice also covers an unrelated Ohio petition in WC Docket 26-167. The notice lists the wrong year for Gateway’s filing in footnote 2. The FCC filing record gives June 17, 2026. The docket lists Maple Grove and its commission’s August 24 response and September 22 reply, and Gateway’s November 25 filing. The filing index establishes receipt, while the filings themselves are needed to verify what the parties said.',
+    links: {
+      notice: { label: 'FCC public notice DA 26-689, p. 1 (PDF)', href: 'https://docs.fcc.gov/public/attachments/DA-26-689A1.pdf#page=1' },
+      petition: { label: 'FCC filing record for Gateway’s June 17 petition, 26109834869', href: 'https://www.fcc.gov/ecfs/filing/26109834869' },
+      response: { label: 'FCC filing record for Maple Grove’s August 24 response, 26110072849', href: 'https://www.fcc.gov/ecfs/filing/26110072849' },
+      reply: { label: 'FCC filing record for Maple Grove’s September 22 reply, 26110077737', href: 'https://www.fcc.gov/ecfs/filing/26110077737' },
+      november: { label: 'FCC filing record for Gateway’s November 25 filing, 26110085373', href: 'https://www.fcc.gov/ecfs/filing/26110085373' },
+    },
+  },
+  S24: {
+    title: 'WH Link, LLC v. City of Otsego, 664 N.W.2d 390 (Minn. App. 2003)',
+    note: 'Minnesota Court of Appeals, C7-02-2062, July 1, 2003. The court affirmed the city’s authority to require a franchise and a service-area condition for WH Link’s proposed television programming. See the facts and parts I–III of the opinion. The commission lawyer cited the case in the October 29 memo (S1).',
+    links: {
+      opinion: { label: 'Minnesota Court of Appeals opinion in WH Link v. Otsego', href: 'https://law.justia.com/cases/minnesota/court-of-appeals/2003/op022062-0701.html' },
+    },
+  },
+  S25: {
+    title: 'Minnesota Equal Access to Broadband Act, SF 2045 and HF 974',
+    note: '94th Legislature. As introduced, SF 2045 § 5, p. 3, lines 15–33, would expressly allow local broadband franchise requirements and fees. The Senate committee log shows the bill was laid over March 21, 2025, for possible inclusion in an omnibus bill. The bill histories show no enactment of SF 2045 or HF 974.',
+    links: {
+      bill: { label: 'SF 2045 as introduced, § 5, p. 3', href: 'https://www.revisor.mn.gov/bills/94/2025/0/SF/2045/versions/0/#pl.3.16' },
+      senate: { label: 'SF 2045 Senate bill history', href: 'https://www.revisor.mn.gov/bills/94/2025/0/SF/2045/' },
+      house: { label: 'HF 974 House companion and bill history', href: 'https://www.revisor.mn.gov/bills/94/2025/0/HF/974/' },
+      committee: { label: 'Senate committee bill log, March 21, 2025 entry, p. 13 (PDF)', href: 'https://www.lrl.mn.gov/archive/minutes/senate/2025/ag/Ag_2025_Bill-Log.pdf#page=13' },
+      statute: { label: 'Current Minnesota Statutes § 116J.399', href: 'https://www.revisor.mn.gov/statutes/cite/116J.399' },
     },
   },
 };

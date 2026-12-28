@@ -17,9 +17,9 @@ const bins = [
   </div>
 
   <figure class="mt-6" aria-labelledby="fiber-divide">
-    <p class="mb-2 text-sm text-muted md:hidden">Swipe or scroll sideways to see the full map.</p>
+    <p class="mb-2 text-sm text-muted md:hidden" id="map-scroll-help">Swipe sideways or focus the map and use the left and right arrow keys.</p>
     <div class="grid border border-rule bg-surface lg:grid-cols-[minmax(0,1fr)_15.5rem]">
-      <div class="map-scroll min-w-0 overflow-x-auto" tabindex="0" role="region" aria-label="Gigabit fiber map">
+      <div class="map-scroll min-w-0 overflow-x-auto" tabindex="0" role="region" aria-label="Gigabit fiber map" aria-describedby="map-scroll-help">
         <img
           class="h-auto w-full min-w-[43.5rem]"
           src="/maps/arden-hills-gigabit-fiber-map.svg"
