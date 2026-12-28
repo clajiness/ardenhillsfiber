@@ -4,13 +4,21 @@ import SiteHeader from '../components/SiteHeader.astro';
 import '../styles/global.css';
 
 interface Props {
-  title?: string;
+  title: string;
   description: string;
+  socialType?: 'website' | 'article';
 }
 
-const { title, description } = Astro.props;
+const { title, description, socialType = 'website' } = Astro.props;
 const siteName = 'Arden Hills Fiber';
-const pageTitle = title ? `${title} | ${siteName}` : `${siteName} | Gigabit fiber access and provider choice`;
+const pageTitle = `${title} | ${siteName}`;
+const canonicalUrl = new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site);
+const socialImage = {
+  url: new URL('/social-preview.png', Astro.site).href,
+  width: 1200,
+  height: 630,
+  alt: 'Arden Hills Fiber. Fiber should be an option for every Arden Hills resident. ardenhillsfiber.org',
+};
 ---
 
 <!doctype html>
@@ -20,12 +28,23 @@ const pageTitle = title ? `${title} | ${siteName}` : `${siteName} | Gigabit fibe
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl.href} />
     <meta name="theme-color" content="#182c38" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={socialType} />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl.href} />
+    <meta property="og:image" content={socialImage.url} />
+    <meta property="og:image:width" content={socialImage.width} />
+    <meta property="og:image:height" content={socialImage.height} />
+    <meta property="og:image:alt" content={socialImage.alt} />
     <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage.url} />
+    <meta name="twitter:image:alt" content={socialImage.alt} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body class="flex min-h-screen flex-col">

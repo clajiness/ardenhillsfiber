@@ -26,9 +26,11 @@ Astro normally serves the development site at `http://localhost:4321`. Use the l
 
 ## Project structure
 
-- `src/pages/` contains the homepage and the Timeline, The Issues, Updates, Sources, FAQ, and About routes.
+- `src/pages/` contains the homepage and The Story, Timeline, Updates, Sources, FAQ, Get Involved, and About routes.
 - `src/layouts/` and `src/components/` contain the shared page structure, navigation, and wordmark.
 - `src/styles/global.css` defines the Tailwind theme and shared styles.
 - `public/` contains static assets such as the favicon.
+
+See [Search and social sharing](./docs/search-and-social.md) for metadata, sitemap, sharing artwork, and search engine setup.
 
 See [AGENTS.md](./AGENTS.md) for editorial and development guidance. The repository owner handles Git operations and deployments.
