@@ -126,4 +126,32 @@ export const sources = {
       fee: { label: 'Ordinance 2015-008 packet copy, franchise fee, printed p. 22 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=26` },
     },
   },
+  S17: {
+    title: 'FCC Minnesota fiber-to-the-premises availability data',
+    note: 'Broadband Data Collection, June 30, 2026 snapshot, December 22, 2026 file revision. The map uses the Minnesota fiber availability download. Its accompanying CSV contains deduplicated counts by H3 cell.',
+    links: {
+      download: { label: 'FCC National Broadband Map data downloads', href: 'https://broadbandmap.fcc.gov/data-download' },
+      filing: { label: 'FCC notice for the June 30, 2026 reporting period (PDF)', href: 'https://docs.fcc.gov/public/attachments/DA-26-630A1.pdf#page=1' },
+      availability: { label: 'FCC fixed availability data overview', href: 'https://help.bdc.fcc.gov/hc/en-us/articles/5290946484763-Fixed-Broadband-Availability-Data-Overview' },
+    },
+  },
+  S18: {
+    title: 'Official map geometry and land-use context',
+    note: 'The MnGeo boundary defines the full city outline. MetroGIS supplies road centerlines and DNR supplies selected water reference features. The city ownership map supports the Army Training Site and Rice Creek Commons markers.',
+    links: {
+      boundaries: { label: 'MnGeo municipal boundary service', href: 'https://feat.gisdata.mn.gov/arcgis/rest/services/MnGeo/CTU/MapServer' },
+      roads: { label: 'MetroGIS road centerline service', href: 'https://arcgis.metc.state.mn.us/data2/rest/services/transportation/Road_Centerlines/FeatureServer/0' },
+      water: { label: 'Minnesota DNR Public Waters Inventory', href: 'https://www.dnr.state.mn.us/waters/watermgmt_section/pwi/maps.html' },
+      land: { label: 'Arden Hills ownership map of the former ammunition plant site', href: 'https://www.cityofardenhills.org/ImageRepository/Document?documentId=7224' },
+      redevelopment: { label: 'City overview of Rice Creek Commons redevelopment', href: 'https://www.cityofardenhills.org/172/TCAAP-Redevelopment' },
+    },
+  },
+  S19: {
+    title: 'Shoreview fiber construction updates',
+    note: 'Shoreview’s project pages, checked December 27, 2026, describe private right-of-way or easement installation as ongoing. They do not identify when individual addresses can order service or which portions were installed after June 30.',
+    links: {
+      gateway: { label: 'Shoreview’s Gateway Fiber construction page', href: 'https://www.shoreviewmn.gov/Services/Public-works-projects/Gateway-Fiber' },
+      att: { label: 'Shoreview’s Forged Fiber–AT&T construction page', href: 'https://www.shoreviewmn.gov/Services/Public-works-projects/ATT-Fiber' },
+    },
+  },
 };
