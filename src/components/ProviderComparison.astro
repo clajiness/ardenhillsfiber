@@ -14,8 +14,8 @@ import SourceLink from './SourceLink.astro';
 
   <p class="max-w-2xl">Three brands reported offering gigabit fiber to homes in the June 2026 FCC data for the map area. The counts include whole map cells, some outside Arden Hills. The filings show where providers reported service. Construction records would show when providers built, who issued permits and which agreements applied. <a href="/sources/#fiber-provider-methodology">FCC provider counts and method</a>.</p>
 
-  <p class="text-sm min-[70rem]:hidden">Scroll across the table to compare all six columns.</p>
-  <div class="overflow-x-auto border border-rule bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sea" role="region" aria-labelledby="provider-table-caption" tabindex="0">
+  <p class="text-sm min-[70rem]:hidden" id="provider-scroll-help">Swipe sideways or focus the table and use the left and right arrow keys to see all six columns.</p>
+  <div class="overflow-x-auto border border-rule bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sea" role="region" aria-labelledby="provider-table-caption" aria-describedby="provider-scroll-help" tabindex="0">
     <table class="w-full border-collapse text-left text-sm leading-relaxed">
       <caption id="provider-table-caption" class="border-b border-rule bg-wash px-3 py-3 text-left font-semibold text-ink">Arden Hills provider requirements in the public record</caption>
       <thead class="bg-wash text-ink">
@@ -49,17 +49,17 @@ import SourceLink from './SourceLink.astro';
           <th scope="row">Comcast / Xfinity</th>
           <td>Cable TV and broadband. Xfinity reported residential gigabit fiber at two locations in the wider map area. <SourceLink source="S21" document="extension">2025 extension text</SourceLink> and <a href="/sources/#fiber-provider-methodology">FCC data</a>.</td>
           <td>Weber said Comcast was exempt because it was considered a telecom company on the broadband side. The legal basis and any comparable permit decision remain unknown. <SourceLink source="S2" document="fees">January minutes, p. 5</SourceLink>.</td>
-          <td>2017 cable franchise with access channels and customer-service terms. Council voted to extend it in 2025. Any separate terms about where Comcast must build broadband are unknown. <SourceLink source="S21" document="terms">2017 terms summary</SourceLink> and <SourceLink source="S21" document="vote">2025 vote</SourceLink>.</td>
+          <td>2017 cable franchise with access channels and customer-service terms. The city signed an extension through June 2032, subject to Comcast’s written acceptance. That acceptance is blank on the city’s archived copy. Any separate terms about where Comcast must build broadband are unknown. <SourceLink source="S21" document="terms">2017 terms summary</SourceLink>, <SourceLink source="S21" document="vote">2025 vote</SourceLink> and <SourceLink source="S21" document="adopted">city-signed ordinance, pp. 1–2</SourceLink>.</td>
           <td>The commission’s lawyer described a 5% cable franchise fee and a separate 3% fee for public, educational and government access (PEG). Internet-only charges and actual construction fees are unknown. <SourceLink source="S6" document="revenue">July minutes, p. 4</SourceLink>.</td>
           <td>Comcast held a cable franchise before the fiber policy. It’s unclear whether the city let Comcast do similar new internet construction under that deal or another rule. <SourceLink source="S21" document="extension">2025 extension text</SourceLink>.</td>
         </tr>
         <tr>
           <th scope="row">CenturyLink<br />(2015 cable franchise)</th>
-          <td>Existing telephone and internet. The city approved a franchise to add Prism TV. <SourceLink source="S15" document="newsletter">City newsletter, p. 4</SourceLink>.</td>
+          <td>Existing telephone and internet. The city approved a franchise to add Prism TV. <SourceLink source="S15" document="minutes">Approved 2015 minutes, pp. 4–5</SourceLink>.</td>
           <td>The proposed cable deal required the usual permits and repairs after construction. The actual construction permits and any separate agreement for internet lines in the right-of-way are unknown. <SourceLink source="S16" document="construction">2015 packet, § 3</SourceLink>.</td>
           <td>Staff described a deal to reach 15% of the city within two years. More construction would be required if 27.5% of eligible customers signed up, a measure called the take rate. Whether those terms still apply is unknown. <SourceLink source="S14" document="memo">2015 memo, pp. 3–4</SourceLink>.</td>
           <td>The proposed deal set a fee of 5% of cable revenue as defined in the deal, including the cable share of discounted bundles. Staff described a separate PEG fee. Internet-only and permit payments are unknown. <SourceLink source="S16" document="revenue">§ 1.2(m)</SourceLink>, <SourceLink source="S16" document="fee">§ 8.3(a)</SourceLink> and <SourceLink source="S14" document="peg">2015 memo, p. 5</SourceLink>.</td>
-          <td>The franchise covered adding TV to an existing network. Whether its terms carried over to the home fiber business AT&amp;T bought is unknown. <SourceLink source="S15" document="newsletter">City newsletter, p. 4</SourceLink> and <SourceLink source="S22" document="lumen">Lumen sale announcement</SourceLink>.</td>
+          <td>The franchise covered adding TV to an existing network. Whether its terms carried over to the home fiber business AT&amp;T bought is unknown. <SourceLink source="S15" document="minutes">Approved 2015 minutes, pp. 4–5</SourceLink> and <SourceLink source="S22" document="lumen">Lumen sale announcement</SourceLink>.</td>
         </tr>
       </tbody>
     </table>
