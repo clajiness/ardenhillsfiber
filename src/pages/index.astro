@@ -10,27 +10,38 @@ const sections = [
   { title: 'Updates', href: '/updates/', summary: 'Find new reporting and changes to existing coverage.' },
   { title: 'Sources', href: '/sources/', summary: 'Find the public records and primary sources behind the coverage.' },
   { title: 'FAQ', href: '/faq/', summary: 'Get answers about Gateway’s application, the council vote and service timing.' },
+  { title: 'Get Involved', href: '/get-involved/', summary: 'Check service at your address, contact the council and share the reporting.' },
   { title: 'About', href: '/about/', summary: 'Learn about the publication’s independence and editorial standards.' },
 ];
 ---
 
-<BaseLayout description="Independent reporting on Arden Hills fiber broadband, with a map of provider-reported gigabit availability and a document check on the city’s franchise requirement.">
+<BaseLayout description="A resident-led effort to expand gigabit fiber access and internet provider choice across Arden Hills, especially in northern neighborhoods.">
   <div class="site-width">
     <section class="border-b border-rule py-8 sm:py-10" aria-labelledby="home-title">
       <div>
-        <p class="eyebrow mb-4 text-sea">Independent local coverage</p>
-        <h1 id="home-title" class="hero-title">Fiber broadband in Arden Hills</h1>
-        <p class="mt-5 max-w-lg text-lg leading-relaxed text-muted">
-          One Arden Hills resident runs this publication independently of the City of Arden Hills, the North Suburban Communications Commission and internet service providers.
-          It follows the local fiber rollout and the public records behind it.
+        <h1 id="home-title" class="hero-title max-w-5xl">Fiber should be an option for every Arden Hills resident</h1>
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+          I live in Arden Hills, and I started this project because I want residents in every neighborhood, especially in the north, to have access to gigabit fiber and a real choice of internet providers. I map where providers report offering fiber and read the public records to understand what’s shaping the rollout.
         </p>
-        <a class="primary-link mt-6" href="/timeline/">
-          Read the timeline <span aria-hidden="true">→</span>
-        </a>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a class="primary-link" href="#reporting-title">Understand the issue <span aria-hidden="true">→</span></a>
+          <a class="inline-flex min-h-11 items-center border border-sea px-4 py-2.5 text-sm font-semibold text-sea hover:bg-wash" href="/get-involved/">See how you can help</a>
+        </div>
       </div>
     </section>
 
     <FiberAvailability />
+
+    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="reporting-title">
+      <h2 id="reporting-title" class="home-section-title">Why is fiber permitting disputed?</h2>
+      <div class="reading-column mt-5">
+        <p>In January 2026, city staff reported that Gateway Fiber had applied to install fiber around Karth Lake and in nearby northeastern neighborhoods. Staff wanted to coordinate installation with planned road work. Read the <SourceLink source="S1" document="memo" />.</p>
+        <p>On February 9, the City Council voted 5–0 on the consent calendar that included Resolution 2026-007. The resolution gives the North Suburban Communications Commission authority over broadband franchising and tells city staff to require a franchise agreement before issuing fiber construction permits in public rights-of-way, such as city streets. In April, an engineer cited that requirement when asked about coordinating Gateway’s work with the road project. Read the <SourceLink source="S4" document="minutes" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S5" document="minutes" />.</p>
+        <p>City officials discussed neighborhood coverage, customer service, street restoration and city revenue. Gateway argues that cable television rules should not apply to its internet-only service. The extra approval step can affect when construction begins and when residents can choose another provider. Gateway’s current permit status and any service date in Arden Hills remain unverified. Read the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S9" document="petition" />.</p>
+        <p>Availability is whether you can order fiber at your address. Affordability depends on what service costs and what your household can pay. The map shows reported availability, and <a href="/issues/#fees">the records on potential franchise fees</a> leave any effect on prices open.</p>
+        <ReportingStatus />
+      </div>
+    </section>
 
     <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="document-check-lead">
       <p class="eyebrow mb-3 text-sea">Document check</p>
@@ -48,16 +59,6 @@ const sections = [
         <p>Anoka County District Court found Gateway likely to qualify as a telecommunications right-of-way user under Minnesota law. The November 9 order barred Blaine and the North Metro Telecommunications Commission from using the disputed cable franchise to block ordinary permit review for Gateway during the relief period. It approved no individual permits. See the order, pp. 9–11 and 14–15. <SourceLink source="S11" document="order" />.</p>
         <p>Arden Hills adopted a similar franchise prerequisite in February. The Blaine order directs no action by Arden Hills or its commission, and Gateway’s local permit status and service date remain unverified. See <SourceLink source="S3" document="resolution" /> and the <SourceLink source="S4" document="minutes" />.</p>
         <p><a href="/issues/#injunction">Read what the injunction does and does not do</a> or <a href="/issues/#regional-comparison">compare Arden Hills, Maple Grove and Blaine</a>.</p>
-      </div>
-    </section>
-
-    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="reporting-title">
-      <h2 id="reporting-title" class="home-section-title">What do city records say about Gateway’s fiber plan?</h2>
-      <div class="reading-column mt-5">
-        <p>In January 2026, city staff reported that Gateway Fiber had applied to install fiber around Karth Lake and in nearby northeastern neighborhoods. Staff wanted to coordinate installation with planned road work. Read the <SourceLink source="S1" document="memo" />.</p>
-        <p>On February 9, the City Council voted 5–0 on the consent calendar that included Resolution 2026-007. The resolution delegates broadband franchising authority to the North Suburban Communications Commission and directs staff to require a franchise before issuing fiber construction permits in public rights-of-way. In April, an engineer cited the franchise requirement when asked whether Gateway’s work could be coordinated with the road project. Read the <SourceLink source="S4" document="minutes" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S5" document="minutes" />.</p>
-        <p>City officials have discussed neighborhood coverage, customer service, restoration and municipal revenue. Gateway argues that cable television rules should not apply to its internet-only service. The records reviewed leave Gateway’s current permit status and service date open. Read the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S9" document="petition" />.</p>
-        <ReportingStatus />
       </div>
     </section>
 
