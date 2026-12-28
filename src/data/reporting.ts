@@ -8,6 +8,7 @@ export const sources = {
     note: 'City of Arden Hills. The broadband staff memo covers the Gateway application, the proposed permitting workflow and the Woodbury example. Attachment A contains commission counsel’s legal analysis.',
     links: {
       memo: { label: 'January staff memo, pp. 1–2 (PDF)', href: `${januaryPacket}#page=58` },
+      providers: { label: 'January staff memo, provider inquiries and Lumen stop-work order, p. 2 (PDF)', href: `${januaryPacket}#page=59` },
       counsel: { label: 'October 29, 2025 Bradley memo, attachment A (PDF)', href: `${januaryPacket}#page=60` },
     },
   },
@@ -109,6 +110,7 @@ export const sources = {
     note: 'Consent item 6J. Pages 3–4 describe the existing phone and internet network, the proposed cable buildout and its market threshold, and the negotiated 5% franchise fee.',
     links: {
       memo: { label: 'November 30, 2015 CenturyLink staff memo, pp. 3–4 (PDF)', href: 'https://cityofardenhills.org/AgendaCenter/ViewFile/Item/2316?fileID=4216#page=3' },
+      peg: { label: '2015 CenturyLink staff memo, PEG fee and Comcast comparison, p. 5 (PDF)', href: 'https://cityofardenhills.org/AgendaCenter/ViewFile/Item/2316?fileID=4216#page=5' },
     },
   },
   S15: {
@@ -124,6 +126,7 @@ export const sources = {
     links: {
       revenue: { label: 'Ordinance 2015-008 packet copy, revenue definition, printed pp. 3–4 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=7` },
       fee: { label: 'Ordinance 2015-008 packet copy, franchise fee, printed p. 22 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=26` },
+      construction: { label: 'Ordinance 2015-008 packet copy, permits and restoration, § 3 (PDF)', href: `${cityRecords}/Item/2184?fileID=4108#page=15` },
     },
   },
   S17: {
@@ -152,6 +155,32 @@ export const sources = {
     links: {
       gateway: { label: 'Shoreview’s Gateway Fiber construction page', href: 'https://www.shoreviewmn.gov/Services/Public-works-projects/Gateway-Fiber' },
       att: { label: 'Shoreview’s Forged Fiber–AT&T construction page', href: 'https://www.shoreviewmn.gov/Services/Public-works-projects/ATT-Fiber' },
+    },
+  },
+  S20: {
+    title: 'Arden Hills right-of-way code, permit application and 2026 fee schedule',
+    note: 'City Code § 360 sets out registration, permits, fees and restoration for work in the city’s public rights-of-way. The published fee schedule lists general rates. Applicant-level permits and actual payments are separate records.',
+    links: {
+      code: { label: 'City Code § 360.08, permit requirement', href: 'https://codelibrary.amlegal.com/codes/ardenhills/latest/ardenhills_mn/0-0-0-770' },
+      application: { label: 'City right-of-way permit application, work and facility types, p. 2 (PDF)', href: 'https://www.cityofardenhills.org/DocumentCenter/View/1836/Right-of-Way-Permit-PDF?bidId=#page=2' },
+      fees: { label: 'Published 2026 fee schedule, public works and excavation fees, p. 7 (PDF)', href: 'https://www.cityofardenhills.org/DocumentCenter/View/8/2026-Fee-Schedule-PDF?bidId=#page=7' },
+    },
+  },
+  S21: {
+    title: 'Comcast cable franchise renewal and extension records',
+    note: 'The 2017 staff summary describes the cable terms. The June 23, 2025 council voted 3–0 to adopt Ordinance 2025-002. The packet text provides for extension through June 30, 2032 subject to Comcast’s written acceptance. The executed extension and 2018 commitments letter remain unverified.',
+    links: {
+      terms: { label: '2017 Comcast cable franchise staff summary, pp. 1–3 (PDF)', href: `${cityRecords}/Item/12594?fileID=20997#page=1` },
+      extension: { label: 'Ordinance 2025-002, extension packet text (PDF)', href: 'https://www.cityofardenhills.org/DocumentCenter/View/6585#page=1' },
+      vote: { label: 'June 23, 2025 council minutes, extension vote, p. 5 (PDF)', href: `${cityRecords}/Item/12755?fileID=21119#page=5` },
+    },
+  },
+  S22: {
+    title: 'Lumen and AT&T announcements on the consumer fiber sale',
+    note: 'The February 2, 2026 announcements describe the closing of the consumer fiber transaction, including Quantum Fiber. They give the scope of the transaction and leave Arden Hills permit-holder identity and any assignment of local agreements unverified.',
+    links: {
+      lumen: { label: 'Lumen’s February 2 closing announcement', href: 'https://ir.lumen.com/news/news-details/2026/Lumen-Completes-Sale-of-Consumer-Fiber-to-the-Home-Business-to-ATT/default.aspx' },
+      att: { label: 'AT&T’s February 2 closing announcement', href: 'https://about.att.com/story/2026/att-lumen-deal-close.html' },
     },
   },
 };
