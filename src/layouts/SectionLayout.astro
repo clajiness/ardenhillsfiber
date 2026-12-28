@@ -4,12 +4,14 @@ import BaseLayout from './BaseLayout.astro';
 interface Props {
   title: string;
   description: string;
+  seoTitle: string;
+  seoDescription: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description, seoTitle, seoDescription } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={seoTitle} description={seoDescription}>
   <div class="site-width py-9 sm:py-14">
     <header class="border-b border-rule pb-7 sm:pb-9">
       <h1 class="section-title">{title}</h1>

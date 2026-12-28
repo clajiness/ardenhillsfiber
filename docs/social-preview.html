@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Arden Hills Fiber social preview artwork</title>
+  <style>
+    :root {
+      --ink: #182c38;
+      --paper: #f8f6ef;
+      --sea: #315f58;
+      --rule: #cbd2c9;
+      --wash: #e9efe8;
+      --mist: #c9dfd7;
+    }
+
+    body {
+      position: relative;
+      box-sizing: border-box;
+      width: 1200px;
+      height: 630px;
+      margin: 0;
+      padding: 58px 76px;
+      overflow: hidden;
+      border-top: 10px solid var(--ink);
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font: bold 34px Georgia, serif;
+      letter-spacing: -0.035em;
+    }
+
+    .wordmark strong {
+      color: var(--sea);
+    }
+
+    h1 {
+      margin: 53px 0 0;
+      font: bold 76px/1.03 Georgia, serif;
+      letter-spacing: -0.055em;
+    }
+
+    .domain {
+      position: absolute;
+      inset: auto 76px 55px;
+      padding-top: 22px;
+      border-top: 1px solid var(--rule);
+      color: var(--sea);
+      font: 600 25px/1.2 system-ui, sans-serif;
+    }
+
+    .fiber-panel {
+      position: absolute;
+      top: 94px;
+      right: 76px;
+      width: 248px;
+      height: 386px;
+      background: var(--wash);
+    }
+  </style>
+</head>
+<body>
+  <div class="wordmark">
+    <img src="../public/favicon.svg" width="48" height="48" alt="">
+    <span>Arden Hills <strong>Fiber</strong></span>
+  </div>
+  <h1>Fiber should be an<br>option for every<br>Arden Hills resident.</h1>
+  <svg class="fiber-panel" viewBox="0 0 248 386" aria-hidden="true">
+    <g fill="none" stroke="#cbd2c9">
+      <path d="M32 0v386M78 0v386M124 0v386M170 0v386M216 0v386
+               M0 32h248M0 78h248M0 124h248M0 170h248
+               M0 216h248M0 262h248M0 308h248M0 354h248"/>
+    </g>
+    <g fill="none" stroke-width="3">
+      <path d="M32 124h68a116 116 0 0 1 116 116v114" stroke="#315f58"/>
+      <path d="M32 170h67a71 71 0 0 1 71 71v67" stroke="#65867c"/>
+      <path d="M32 216h65a27 27 0 0 1 27 27v19" stroke="#91aea2"/>
+    </g>
+    <g fill="#e9efe8" stroke-width="3">
+      <circle cx="32" cy="124" r="4" stroke="#315f58"/>
+      <circle cx="32" cy="170" r="4" stroke="#65867c"/>
+      <circle cx="32" cy="216" r="4" stroke="#91aea2"/>
+      <circle cx="216" cy="354" r="7" stroke="#315f58"/>
+      <circle cx="170" cy="308" r="7" stroke="#65867c"/>
+      <circle cx="124" cy="262" r="7" stroke="#91aea2"/>
+    </g>
+  </svg>
+  <div class="domain">ardenhillsfiber.org</div>
+</body>
+</html>

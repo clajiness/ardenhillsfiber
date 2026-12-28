@@ -4,7 +4,12 @@ import SectionLayout from '../layouts/SectionLayout.astro';
 import { sources } from '../data/reporting';
 ---
 
-<SectionLayout title="Sources" description="Find the city records, state laws and public statements behind the story.">
+<SectionLayout
+  title="Sources"
+  description="Find the city records, state laws and public statements behind the story."
+  seoTitle="Primary Sources and Fiber Map Data"
+  seoDescription="Find Arden Hills meeting records, court orders, and state laws behind the coverage, plus the FCC data and methods used for the local fiber map."
+>
   <ReportingStatus />
   <h2 id="fiber-map-methodology">How I made the gigabit fiber map</h2>
   <p>I used the Minnesota file for fiber that reaches a home or business. It comes from the <a href="#s17">Federal Communications Commission’s Broadband Data Collection</a>, with service reported as of <time datetime="2026-06-30">June 30, 2026</time>. The file was updated on <time datetime="2026-12-22">December 22, 2026</time>. I kept technology code 50 (fiber) and records for home service or combined home and business service. The same provider record had to list both speeds, at least 1,000 Mbps down and 100 Mbps up.</p>
