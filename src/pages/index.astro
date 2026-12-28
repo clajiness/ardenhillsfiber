@@ -1,27 +1,32 @@
 ---
 import FiberAvailability from '../components/FiberAvailability.astro';
+import SourceLink from '../components/SourceLink.astro';
 import ReportingStatus from '../components/ReportingStatus.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const sections = [
-  { title: 'The Story', href: '/issues/', summary: 'Follow the investigation from a proposed fiber build to a franchise dispute.' },
+  { title: 'The Story', href: '/issues/', summary: 'See what Gateway proposed and how the city changed the permit rules.' },
   { title: 'Timeline', href: '/timeline/', summary: 'Find key events in the order they happened.' },
   { title: 'Updates', href: '/updates/', summary: 'Find new reporting and changes to existing coverage.' },
-  { title: 'Sources', href: '/sources/', summary: 'Find the public records and primary sources behind the coverage.' },
-  { title: 'FAQ', href: '/faq/', summary: 'Get answers about Gateway’s application, the council vote and service timing.' },
+  { title: 'Sources', href: '/sources/', summary: 'Read the city records, court documents and data behind the story.' },
+  { title: 'FAQ', href: '/faq/', summary: 'Get quick answers about the vote, Gateway’s plans and when service might start.' },
   { title: 'Get Involved', href: '/get-involved/', summary: 'Find specific requests to bring to city officials and check service at your address.' },
-  { title: 'About', href: '/about/', summary: 'Learn about the publication’s independence and editorial standards.' },
+  { title: 'About', href: '/about/', summary: 'See why I started the site and how I check the facts.' },
 ];
 ---
 
-<BaseLayout description="A resident-led effort to expand gigabit fiber access and internet provider choice across Arden Hills, especially in northern neighborhoods.">
+<BaseLayout description="I want every Arden Hills neighborhood, especially in the north, to have fast fiber internet and a choice of providers.">
   <div class="site-width">
     <section class="border-b border-rule py-8 sm:py-10" aria-labelledby="home-title">
       <div>
         <h1 id="home-title" class="hero-title max-w-5xl">Fiber should be an option for every Arden Hills resident</h1>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          I live in Arden Hills, and I started this project because I want residents in every neighborhood, especially in the north, to have access to gigabit fiber and a real choice of internet providers. I map where providers report offering fiber and read the public records to understand what’s shaping the rollout.
+          I live in Arden Hills. I want every neighborhood, especially in the north, to have fast fiber internet and a real choice of providers. I map where providers say they offer service and read public records to see what shapes where they build.
         </p>
+        <div class="reading-column mt-5">
+          <p>Gateway Fiber applied to build home internet service around Karth Lake. The City Council then told staff to require a separate agreement, called a franchise, before issuing fiber construction permits. That extra step matters if you’re waiting for another internet option. Gateway’s permit status and any service date are still unclear.</p>
+          <p class="text-sm"><SourceLink source="S1" document="memo">City staff’s report on Gateway’s application</SourceLink>, <SourceLink source="S3" document="resolution">Resolution 2026-007</SourceLink> and <SourceLink source="S4" document="minutes">the council’s vote</SourceLink>.</p>
+        </div>
         <div class="mt-6 flex flex-wrap gap-3">
           <a class="primary-link" href="/issues/">Read the story <span aria-hidden="true">→</span></a>
           <a class="inline-flex min-h-11 items-center border border-sea px-4 py-2.5 text-sm font-semibold text-sea hover:bg-wash" href="/get-involved/">See how you can help</a>
@@ -35,23 +40,23 @@ const sections = [
       <h2 id="advocacy-title" class="home-section-title">What I want to see change</h2>
       <div class="reading-column mt-5">
         <ul>
-          <li><strong>Reconsider Resolution 2026-007.</strong> Revise or remove the disputed broadband franchise prerequisite so fiber construction applications receive timely, lawful right-of-way permit review.</li>
-          <li><strong>Apply clear, consistent requirements.</strong> Make the rules transparent for providers proposing comparable work and encourage fair competition.</li>
-          <li><strong>Encourage gigabit fiber across the city.</strong> Prioritize northern neighborhoods with limited fiber availability.</li>
-          <li><strong>Keep residents informed.</strong> Publish permit status, outstanding requirements, decisions and anticipated construction timelines.</li>
+          <li><strong>Review fiber permits without unnecessary delays.</strong> I want the council to change or remove the rule that providers must get a separate agreement before the city issues permits. That rule is in Resolution 2026-007. The city should review applications promptly and follow state law.</li>
+          <li><strong>Give providers a fair chance to compete.</strong> Publish the rules and apply them consistently to providers asking to do similar work.</li>
+          <li><strong>Bring fast fiber to more neighborhoods.</strong> Encourage providers to offer gigabit speeds across the city, especially in northern neighborhoods with few fiber options.</li>
+          <li><strong>Tell residents where things stand.</strong> Post which permits are pending, what’s still needed, what the city has decided and when work might start.</li>
         </ul>
-        <p>These goals go together with lawful management of streets and utility easements, construction oversight and reasonable restoration requirements. I’ll judge success by whether residents can order gigabit fiber and have a meaningful choice of providers.</p>
+        <p>The city can still inspect work and require crews to repair what they disturb. I’ll judge success by whether residents can order gigabit fiber and have a real choice of providers.</p>
         <p><a href="/get-involved/">See what to ask city officials to do</a>.</p>
       </div>
     </section>
 
     <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="reporting-title">
-      <h2 id="reporting-title" class="home-section-title">The reporting behind the campaign</h2>
+      <h2 id="reporting-title" class="home-section-title">Read the records behind the story</h2>
       <div class="reading-column mt-5">
         <p><a href="/issues/">Read the investigation</a> into how Gateway’s proposal to build fiber in the Karth Lake area became a dispute over the city’s permit requirements.</p>
         <ul>
-          <li id="document-check-lead"><a href="/issues/#document-check">See how the wording changed from counsel’s memo to the permit instruction</a>.</li>
-          <li id="latest-development"><a href="/issues/#injunction">Read what the temporary Blaine injunction changed</a>.</li>
+          <li id="document-check-lead"><a href="/issues/#document-check">Compare what the lawyer wrote with what the city required</a>.</li>
+          <li id="latest-development"><a href="/issues/#injunction">See what the court’s temporary order changed in Blaine</a>.</li>
         </ul>
         <ReportingStatus />
       </div>

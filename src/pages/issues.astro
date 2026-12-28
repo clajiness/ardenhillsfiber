@@ -8,27 +8,30 @@ import SourceLink from '../components/SourceLink.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const contents = [
-  { id: 'availability', label: 'The fiber availability gap' },
-  { id: 'gateway-proposal', label: 'Gateway’s proposal and the road project' },
-  { id: 'council-vote', label: 'The commission’s recommendation and the council vote' },
-  { id: 'legal', label: 'How a legal interpretation became a permit prerequisite' },
-  { id: 'coverage', label: 'Why officials supported franchising' },
-  { id: 'provider-treatment', label: 'Whether providers face consistent requirements' },
-  { id: 'regional-developments', label: 'Maple Grove, Blaine and the FCC' },
-  { id: 'next-steps', label: 'What remains unresolved and what I want to change' },
+  { id: 'availability', label: 'Where residents have fewer fiber options' },
+  { id: 'gateway-proposal', label: 'How Gateway’s plans lined up with road work' },
+  { id: 'council-vote', label: 'How the City Council changed the rules' },
+  { id: 'legal', label: 'How a legal opinion became a city rule' },
+  { id: 'coverage', label: 'Why officials wanted a separate agreement' },
+  { id: 'provider-treatment', label: 'Are fiber providers being treated equally?' },
+  { id: 'regional-developments', label: 'What happened in other cities and at the FCC' },
+  { id: 'next-steps', label: 'What happens next?' },
 ];
 ---
 
-<BaseLayout title="The Story" description="How fiber construction became a franchise dispute in Arden Hills, and what it means for residents waiting for more internet options.">
+<BaseLayout title="The Story" description="Gateway Fiber applied to build near Karth Lake. See why Arden Hills added a step before issuing permits and what it means for residents waiting for more internet options.">
   <article class="site-width py-9 sm:py-14" aria-labelledby="story-title">
     <header class="border-b border-rule pb-7 sm:pb-9">
       <p class="eyebrow mb-3 text-sea">The Story</p>
-      <h1 id="story-title" class="section-title max-w-4xl">How fiber construction became a franchise dispute in Arden Hills</h1>
-      <div class="reading-column mt-5">
-        <p>City staff reported that Gateway Fiber applied to build a residential network in the Karth Lake area of Arden Hills. The City Council then required providers to obtain a franchise agreement through a regional commission before the city issues fiber construction permits. That added a step between Gateway’s proposal and a potential new internet option for residents. <SourceLink source="S1" document="memo" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S4" document="minutes" />.</p>
-        <p>Whether Minnesota law allows the city to require that agreement for Gateway’s internet-only network is disputed. The latest local permit disposition, any signed Gateway franchise and any construction or service date remain unverified. <SourceLink source="S7" document="permits" />, <SourceLink source="S9" document="petition" /> and <a href="/sources/#outstanding-records">records still outstanding</a>.</p>
-        <ReportingStatus />
-      </div>
+      <h1 id="story-title" class="section-title max-w-4xl">Gateway wanted to build fiber. The city added a step.</h1>
+      <section class="reading-column mt-5 border border-rule border-l-4 border-l-sea bg-wash p-4 sm:p-6" aria-labelledby="story-in-brief">
+        <h2 id="story-in-brief">The story in brief</h2>
+        <p>Gateway Fiber applied to build home internet service near Karth Lake. The Arden Hills City Council then told staff to require a separate agreement, called a franchise, before issuing fiber permits.</p>
+        <p>The city and Gateway disagree on whether state law allows that extra step. Residents are still waiting for answers about the permits and when they might get another internet option.</p>
+        <p><strong>What I want.</strong> I want the city to revisit the rule, review permits promptly and help more residents get fiber and a real choice of providers.</p>
+        <p class="text-sm"><SourceLink source="S1" document="memo">Staff report on Gateway’s application</SourceLink>, <SourceLink source="S3" document="resolution">the resolution</SourceLink>, <SourceLink source="S4" document="minutes">the council vote</SourceLink>, <SourceLink source="S7" document="permits">state permit law</SourceLink> and <SourceLink source="S9" document="petition">Gateway’s position</SourceLink>.</p>
+      </section>
+      <div class="mt-5 max-w-2xl"><ReportingStatus /></div>
     </header>
 
     <nav class="reading-column my-7 border border-rule bg-surface p-4 sm:my-9 sm:p-6" aria-labelledby="story-contents">
@@ -40,57 +43,64 @@ const contents = [
 
     <div class="space-y-9 sm:space-y-12">
       <section class="reading-column" aria-labelledby="availability">
-        <h2 id="availability">The fiber availability gap</h2>
-        <p>In the FCC’s June 30, 2026 snapshot, many areas around northern Arden Hills had few or no locations where providers reported offering residential gigabit fiber. Several areas near and south of I‑694 had more. The <a href="/#fiber-divide">availability map</a> counts reported locations with at least 1,000 Mbps download and 100 Mbps upload. Its cells can cross city limits, and housing density and land use affect the counts. The snapshot cannot establish what caused the gap or whether a household can order service today. <a href="/sources/#fiber-map-methodology">Map methodology and sources</a>.</p>
-        <p>Nearby construction shows why the dates matter. Shoreview listed Gateway and Forged Fiber–AT&amp;T installation as ongoing in December, after the snapshot date. Its project pages leave address-level service dates open. <SourceLink source="S19" document="gateway" /> and <SourceLink source="S19" document="att" />.</p>
+        <h2 id="availability">Where residents have fewer fiber options</h2>
+        <p>Many areas in northern Arden Hills show few or no places where providers said they offered fast fiber internet. Several areas near and south of I‑694 show more. That’s what providers reported to the Federal Communications Commission (FCC) as of June 30, 2026.</p>
+        <p>The <a href="/#fiber-divide">fiber map</a> counts places with reported download speeds of at least 1,000 megabits per second (Mbps), or one gigabit per second, and uploads of at least 100 Mbps. Some map cells cross city limits. Housing density and land use affect the counts. Check with a provider to see what you can order today. The map leaves the reasons for the gap open. <a href="/sources/#fiber-map-methodology">Map methodology and sources</a>.</p>
+        <p>Nearby construction shows why the dates matter. In December, Shoreview listed Gateway and Forged Fiber–AT&amp;T as still installing fiber. The June data miss any work done after June 30. Shoreview’s pages give no date for when a specific home can get service. <SourceLink source="S19" document="gateway" /> and <SourceLink source="S19" document="att" />.</p>
       </section>
 
       <section class="reading-column" aria-labelledby="gateway-proposal">
-        <h2 id="gateway-proposal">Gateway’s proposal and the road project</h2>
-        <p>As Arden Hills planned its 2026 pavement program, Public Works saw a chance to coordinate fiber installation with the road work. In January, staff identified Gateway’s application for Karth Lake and nearby neighborhoods as the only residential fiber application on hand. Intrepid Fiber and Lumen/AT&amp;T had also made inquiries. Gateway’s full application and exact project boundaries remain outstanding. <SourceLink source="S1" document="providers" /> and <a href="/sources/#outstanding-records">records still outstanding</a>.</p>
-        <p id="permits">A <strong>right-of-way permit</strong> governs physical work in public spaces such as streets and utility easements. Staff proposed keeping ordinary coordination, restoration and inspections after franchise clearance. A <strong>franchise</strong> is a broader agreement that can set terms for coverage, customer service, payment and enforcement. Whether the city would require that agreement before permitting Gateway’s work became the next question. <SourceLink source="S1" document="memo" />, <SourceLink source="S7" document="definitions" /> and <SourceLink source="S3" document="letter" />.</p>
+        <h2 id="gateway-proposal">How Gateway’s plans lined up with road work</h2>
+        <p>When Arden Hills planned its 2026 road work, Public Works saw a chance to install fiber around the same time. In January, staff said Gateway’s plan for Karth Lake and nearby neighborhoods was the only application they had for home fiber. Intrepid Fiber and Lumen/AT&amp;T had also made inquiries. Gateway’s full application and the exact list of streets it covers are still unavailable in the records reviewed here. <SourceLink source="S1" document="providers" /> and <a href="/sources/#outstanding-records">records still outstanding</a>.</p>
+        <p id="permits">A <strong>right-of-way permit</strong> covers work in streets and other areas set aside for roads or utilities. It can require crews to coordinate work, allow inspections and repair what they disturb. A <strong>franchise</strong> is a broader agreement. It can set rules for who gets service, how the provider handles complaints, what the provider pays and how officials enforce the agreement.</p>
+        <p>Staff proposed keeping the usual permit steps once a provider had a franchise. The question was whether Gateway needed that extra agreement in the first place. <SourceLink source="S1" document="memo" />, <SourceLink source="S7" document="definitions" /> and <SourceLink source="S3" document="letter" />.</p>
       </section>
 
       <section class="reading-column" aria-labelledby="council-vote">
-        <h2 id="council-vote">From the commission’s recommendation to a council vote</h2>
-        <p>On October 29, 2025, Michael Bradley, counsel to the North Suburban Communications Commission (NSCC), cited a federal court decision as a reason to revisit how Minnesota classifies broadband-only networks. He wrote that broadband was “more likely” to qualify as a cable communications system. Arden Hills’ February packet says the commission recommended on December 8 that member cities refer broadband construction inquiries to it for franchise discussions. The commission’s own minutes remain outstanding. <SourceLink source="S1" document="counsel" /> and <SourceLink source="S3" document="resolution" />.</p>
-        <p>On January 12, council members discussed affordability, competitive advantages for existing providers and how cable fees supported local services. Mayor David Grant noted no opposition and directed staff to proceed. On February 9, the council voted 5–0 on the consent calendar, a group of items approved together, which included Resolution 2026-007 as item 8K. The resolution delegated broadband franchising to NSCC and directed staff to require a franchise before issuing fiber construction permits. <SourceLink source="S2" document="minutes" />, <SourceLink source="S4" document="minutes" /> and <SourceLink source="S3" document="resolution" />.</p>
-        <p>The packet’s sample letter says the city would defer permit action until franchising was complete. Whether the city sent that letter to Gateway remains unverified. When Councilmember Emily Rousseau asked in April about coordinating Gateway’s installation with the pavement and utility project, Engineer Fisher said he understood there was interest and that a franchise agreement would have to be in place first. Councilmember Kurt Weber relayed counsel’s view that the requirement was unlikely to reduce provider interest. <SourceLink source="S3" document="letter" /> and <SourceLink source="S5" document="minutes" />.</p>
+        <h2 id="council-vote">How the City Council changed the rules</h2>
+        <p>Michael Bradley is the lawyer for the North Suburban Communications Commission (NSCC), a group of nine cities that oversees cable agreements. On October 29, 2025, he cited a federal court decision as a reason to take another look at how Minnesota treats internet-only networks. He wrote that broadband was “more likely” to qualify as a cable communications system. <SourceLink source="S8" document="governance" /> and <SourceLink source="S1" document="counsel" />.</p>
+        <p>Arden Hills’ February meeting packet says the commission recommended on December 8 that member cities send providers to it to discuss a franchise. The commission’s own meeting record is still missing from this reporting. <SourceLink source="S3" document="resolution" />.</p>
+        <p>On January 12, council members discussed what the rule might cost residents and whether it could give existing providers an edge. They also talked about how cable fees paid for local services. Mayor David Grant noted no opposition and told staff to move ahead. <SourceLink source="S2" document="minutes" />.</p>
+        <p>On February 9, the council voted 5–0 to approve a group of items together, called the consent calendar. Item 8K was Resolution 2026-007. It gave NSCC authority over internet franchises and told staff to require one before issuing fiber construction permits. <SourceLink source="S4" document="minutes" /> and <SourceLink source="S3" document="resolution" />.</p>
+        <p>The packet includes a sample letter that says the city would wait to act on a permit until the franchise was in place. The records reviewed here leave open whether staff sent it to Gateway. <SourceLink source="S3" document="letter" />.</p>
+        <p>In April, Councilmember Emily Rousseau asked if Gateway could install fiber alongside the road and utility work. Engineer Fisher said he understood there was interest and that Gateway would need a franchise first. Councilmember Kurt Weber said the commission’s lawyer thought the rule was unlikely to make providers less interested. <SourceLink source="S5" document="minutes" />.</p>
       </section>
 
       <section aria-labelledby="legal">
         <div class="reading-column mb-5">
-          <h2 id="legal">How disputed legal advice became a permit prerequisite</h2>
-          <p>The new permit step turned on how the city classified the network. Minnesota’s telecommunications law, Chapter 237, generally covers companies that own or control facilities carrying voice or data in public rights-of-way, or seek to do so. It allows cities to regulate construction and recover eligible management costs, and bars a franchise requirement for qualifying users. Cable systems regulated under Chapter 238 generally fall outside that definition. <SourceLink source="S7" document="definitions" />, <SourceLink source="S7" document="permits" /> and <SourceLink source="S7" document="cable" />.</p>
-          <p>The city’s resolution and commission counsel rely on the cable framework. Gateway argues in its public petition that cable television rules should not apply to its internet-only service. Bradley also defended the state-law basis for franchising on behalf of other local governments in a related federal proceeding. The original filings and disposition in Gateway’s separate FCC proceeding remain unverified in this reporting. <SourceLink source="S3" document="resolution" />, <SourceLink source="S6" document="minutes" />, <SourceLink source="S9" document="petition" /> and <SourceLink source="S10" document="statement" />.</p>
+          <h2 id="legal">How a legal opinion became a city rule</h2>
+          <p>Why does the legal label matter? It can decide whether a provider needs a franchise or can go through the usual permit process.</p>
+          <p>Chapter 237 of Minnesota law generally covers companies that own or control lines carrying voice or data in public rights-of-way, or seek to do so. Cities can set construction rules and recover certain costs. They cannot require a franchise from companies that qualify under that law. Cable systems regulated under Chapter 238 generally fall outside that definition. <SourceLink source="S7" document="definitions" />, <SourceLink source="S7" document="permits" /> and <SourceLink source="S7" document="cable" />.</p>
+          <p>The city’s resolution and the commission’s lawyer rely on the cable rules. In its public petition, Gateway argues that those rules should not apply to its internet-only service. In a related federal proceeding, Bradley also argued on behalf of other local governments that state law allows them to require a franchise. Gateway brought a separate matter to the FCC. Its original filings and any decision remain unverified here. <SourceLink source="S3" document="resolution" />, <SourceLink source="S6" document="minutes" />, <SourceLink source="S9" document="petition" /> and <SourceLink source="S10" document="statement" />.</p>
         </div>
         <div class="reading-column max-w-none"><DocumentCheck /></div>
       </section>
 
       <section aria-labelledby="coverage">
         <div class="reading-column">
-          <h2 id="coverage">Why officials supported franchising</h2>
-          <p>A franchise could give the city leverage over where providers build and how they respond to complaints. Council members and commission counsel discussed whether providers might bypass some neighborhoods, and Mayor Grant raised construction and restoration standards. City staff described Woodbury’s agreement with Intrepid as requiring a five-year citywide buildout, allowing retail providers to sell service on an open-access network and offering discounts for seniors and people with disabilities. Any comparable terms for Gateway in Arden Hills remain unverified. <SourceLink source="S6" document="minutes" /> and <SourceLink source="S1" document="memo" />.</p>
+          <h2 id="coverage">Why officials wanted a separate agreement</h2>
+          <p>Officials said a franchise could give the city more say over which neighborhoods get fiber and how providers handle complaints. They discussed whether some neighborhoods might get skipped. Mayor Grant also raised standards for construction and repairs. <SourceLink source="S6" document="minutes" />.</p>
+          <p>City staff pointed to Woodbury’s deal with Intrepid. They said it calls for fiber across the city within five years, lets other providers sell internet service on the same network and offers discounts for seniors and people with disabilities. Any similar terms for Gateway in Arden Hills remain unverified. <SourceLink source="S1" document="memo" />.</p>
         </div>
 
         <div class="reading-column mt-6 max-w-none">
-          <h3 id="revenue-debate" class="font-editorial text-2xl leading-tight text-ink">The council discussed revenue and competition before the vote</h3>
+          <h3 id="revenue-debate" class="font-editorial text-2xl leading-tight text-ink">What the council said about money and competition</h3>
           <div class="grid items-start gap-4 md:grid-cols-2">
             <figure class="border border-rule border-t-2 border-t-sea bg-surface p-4">
               <blockquote class="font-editorial text-xl leading-snug text-ink">“As cable dries up, we need to keep those fees coming in so we can keep providing the television service for residents.”</blockquote>
               <figcaption class="mt-3 border-t border-rule pt-3 text-sm">Councilmember Kurt Weber, as recorded in the approved <SourceLink source="S2" document="fees">January 12 work session minutes, p. 5</SourceLink> · <a href="/sources/#s2">Source S2</a></figcaption>
             </figure>
             <div class="space-y-3">
-              <p>When Grant asked who would receive franchise fees, City Administrator Jessica Jagoe confirmed the city would receive the revenue. Weber also raised the possibility that existing providers could have a competitive advantage if they faced different requirements.</p>
-              <p>Councilmember Brenda Holden asked about the cost to a provider and raised affordability concerns for residents. Jagoe had no cost figure. <SourceLink source="S2" document="minutes" />.</p>
+              <p>When Grant asked who would get franchise fees, City Administrator Jessica Jagoe said the city would. Weber also said different rules could give existing providers an edge.</p>
+              <p>Councilmember Brenda Holden asked what the fee would cost a provider and raised concerns about what residents could afford. Jagoe had no cost figure. <SourceLink source="S2" document="minutes" />.</p>
             </div>
           </div>
         </div>
 
         <div class="reading-column mt-6">
-          <h3 id="fees" class="font-editorial text-2xl leading-tight text-ink">Who receives the fees and what they could cost</h3>
-          <p>In July, Bradley said cable revenue had declined and described two payments under the existing cable arrangement. Most of the cable franchise fee goes to the city. A separate public, educational and governmental access fee, known as a PEG fee, goes to the commission to support NineNorth and access television. <SourceLink source="S6" document="revenue" /> and <SourceLink source="S8" document="governance" />.</p>
-          <p>The January staff memo listed 5% of gross revenue as a term of the Woodbury agreement. In July, Rousseau estimated Arden Hills might receive about $27,000 per year, excluding multifamily housing. Bradley called the figure a guess. Any Gateway fee, its effect on deployment and whether residents would see higher bills remain unknown. Availability is whether a household can order service. Affordability depends on the price and what the household can pay. <SourceLink source="S1" document="memo" /> and <SourceLink source="S6" document="revenue" />.</p>
+          <h3 id="fees" class="font-editorial text-2xl leading-tight text-ink">Where would the money go?</h3>
+          <p>In July, Bradley said cable revenue had fallen. He described two payments under the cable deal. Most of the cable franchise fee goes to the city. A separate fee for public, educational and government access, called a PEG fee, goes to the commission to support NineNorth and local access TV. <SourceLink source="S6" document="revenue" /> and <SourceLink source="S8" document="governance" />.</p>
+          <p>Staff said the Woodbury deal sets a fee of 5% of gross revenue, or revenue before expenses. In July, Rousseau made a rough estimate that Arden Hills might receive about $27,000 a year, leaving out apartments and other multi-unit housing. Bradley called the figure a guess. It’s still unclear what Gateway would pay, if anything, or whether a fee would affect where fiber gets built or what residents pay. Getting service at your address and being able to afford it are separate questions. <SourceLink source="S1" document="memo" /> and <SourceLink source="S6" document="revenue" />.</p>
         </div>
       </section>
 
@@ -98,36 +108,42 @@ const contents = [
 
       <section aria-labelledby="regional-developments">
         <div class="reading-column">
-          <h2 id="regional-developments">Similar disputes in Maple Grove and Blaine, and a federal proposal</h2>
-          <p>The Arden Hills vote addressed when the city could issue a permit. Maple Grove made franchising part of deciding whether an application was complete. In Blaine, a court considered whether a similar requirement could block ordinary permit review for Gateway during litigation.</p>
-          <h3 id="maple-grove" class="font-editorial text-2xl leading-tight text-ink">Maple Grove put the franchise step before a complete application</h3>
-          <p>Maple Grove’s March 16 consent-calendar vote included Ordinance 26-04. The unsigned packet copy defines broadband-only consumer service with a minimum of 25 Mbps download and 3 Mbps upload. It requires a franchise through the Northwest Suburbs Cable Communications Commission for a covered provider’s right-of-way permit application to be complete. The April 6 minutes record approval of the March 16 minutes. The signed ordinance, effective date and later code history remain unverified. <SourceLink source="S12" document="minutes" />, <SourceLink source="S12" document="ordinance" /> and <SourceLink source="S12" document="approval" />.</p>
-          <p>The staff action form says the March 2 work session led to the amendment and discusses declining cable franchise revenue that supports CCX Media. <SourceLink source="S12" document="staff" />.</p>
+          <h2 id="regional-developments">What happened in other cities and at the FCC</h2>
+          <p>Arden Hills added a step before staff could issue a permit. Maple Grove put a similar step earlier in the process. A judge in Blaine took up the question of whether the extra step could block Gateway’s permit review while its case was still open. The FCC also proposed separate rules for how governments process permits.</p>
+          <h3 id="maple-grove" class="font-editorial text-2xl leading-tight text-ink">Maple Grove required a deal before an application was complete</h3>
+          <p>Maple Grove passed Ordinance 26-04 as part of its March 16 consent-calendar vote. In the unsigned copy, providers covered by the rule need a franchise through the Northwest Suburbs Cable Communications Commission before the city treats their permit application as complete. The rule defines internet-only consumer service using minimum speeds of 25 Mbps down and 3 Mbps up.</p>
+          <p>The council approved the March 16 minutes on April 6. The signed law, when it took effect and any later changes to the city code remain unverified. <SourceLink source="S12" document="minutes" />, <SourceLink source="S12" document="ordinance" /> and <SourceLink source="S12" document="approval" />.</p>
+          <p>Staff wrote that the March 2 work session led to the change. They also discussed the drop in cable franchise revenue that supports CCX Media. <SourceLink source="S12" document="staff" />.</p>
         </div>
 
         <div class="reading-column mt-6 max-w-none"><InjunctionExplainer /></div>
 
         <div class="reading-column mt-6">
-          <h3 id="blaine-reasoning" class="font-editorial text-2xl leading-tight text-ink">Why the court granted temporary relief</h3>
-          <p>The court’s preliminary findings describe more than 100 permit packages issued in Blaine since September 2023 without a cable franchise. Gateway’s network passed 11,208 locations, and its planned expansion would pass about 3,400 more homes and businesses. These figures describe network reach and planned reach. The order gives no subscriber count from those figures. November 9 order, ¶¶ 3, 6, 15 and 26. <SourceLink source="S11" document="order" />.</p>
-          <p>The court found Gateway likely to qualify as a telecommunications right-of-way user under Chapter 237 because its facilities carry voice and data. It reasoned that Gateway’s network in Blaine did not receive, amplify and distribute broadcast-type programming as described in Chapter 238. Gateway’s state authority to offer limited local telecommunications services, described as “local niche services,” supported the preliminary conclusion. The reasoning bears on the same state-law question in Arden Hills. The relief applies to Gateway and the named defendants. November 9 order, pp. 9–11 and 14–15. <SourceLink source="S11" document="order" /> and <a href="/sources/#s7">Minnesota statutes at issue</a>.</p>
+          <h3 id="blaine-reasoning" class="font-editorial text-2xl leading-tight text-ink">Why the judge set the franchise rule aside</h3>
+          <p>The judge’s early findings describe more than 100 permit packages issued in Blaine since September 2023 without a cable franchise. Gateway had run fiber past 11,208 locations and planned to reach about 3,400 more homes and businesses. Those numbers show where the network reached or planned to reach. The order gives no count of paying customers. November 9 order, ¶¶ 3, 6, 15 and 26. <SourceLink source="S11" document="order" />.</p>
+          <p>The judge found Gateway likely to qualify under Chapter 237 because its lines carry voice and data. The judge also found that Gateway’s Blaine network did not receive, boost and distribute broadcast-type programming as described in Chapter 238. The state had authorized Gateway to offer limited local telecommunications services called “local niche services,” which supported the judge’s early conclusion.</p>
+          <p>The reasoning speaks to the same question in Arden Hills. The temporary order applies to Gateway, Blaine and Blaine’s commission. November 9 order, pp. 9–11 and 14–15. <SourceLink source="S11" document="order" /> and <a href="/sources/#s7">Minnesota statutes at issue</a>.</p>
         </div>
 
         <div class="reading-column mt-6 max-w-none"><RegionalComparison /></div>
 
         <div class="reading-column mt-6">
-          <h3 id="fcc-proposal" class="font-editorial text-2xl leading-tight text-ink">The FCC’s separate proposal for wired networks</h3>
-          <p>The FCC adopted a notice of proposed rulemaking on June 25, 2026, released it June 26 and published a summary August 7. Under the proposal, if a government failed to process a covered authorization within 120 days, it would be presumed to have effectively prohibited covered service or construction. The government could present evidence to rebut that presumption. The proposal provides no automatic permit approval. <SourceLink source="S13" document="notice" />.</p>
-          <p>The FCC also seeks comment on tying fees to a reasonable approximation of direct right-of-way management costs, identifying fee levels presumed to comply, counting noncash contributions toward those limits and restricting added requirements based on other possible uses of the infrastructure. Any effect in Arden Hills would depend on the text and legal scope of a final rule. A later final rule and its application to Gateway remain unverified. <SourceLink source="S13" document="notice" />.</p>
+          <h3 id="fcc-proposal" class="font-editorial text-2xl leading-tight text-ink">Could federal rules speed up fiber permits?</h3>
+          <p>The FCC proposed a 120-day standard for permits and other approvals covered by the rule. If a government took longer, the starting assumption would be that the delay effectively blocked the service or construction. The government could show evidence to challenge that assumption. The proposal gives no automatic permit approval.</p>
+          <p>The FCC adopted the proposal on June 25, 2026, released it June 26 and published a summary August 7. <SourceLink source="S13" document="notice" />.</p>
+          <p>The FCC also asked whether fees should roughly match what a government spends directly to manage public rights-of-way. It asked which fee levels should be treated as acceptable, whether contributions other than money should count toward the limits, and whether to restrict extra requirements based on other ways the network might be used.</p>
+          <p>What this means for Arden Hills would depend on the words and legal scope of any final rule. A later final rule and whether it covers Gateway remain unverified here. <SourceLink source="S13" document="notice" />.</p>
         </div>
       </section>
 
       <section class="reading-column border-t border-rule pt-7" aria-labelledby="next-steps">
-        <h2 id="next-steps">What remains unresolved in Arden Hills</h2>
-        <p>The council vote and the engineer’s April remarks establish the policy and its relevance to Gateway’s proposal. A current permit file would show what action the city has taken, what requirements remain and which streets the project covers. An executed agreement, if one exists, would show any coverage, service, construction or fee commitments. Comparable provider files would show whether the city applied the same requirements to similar work. <SourceLink source="S4" document="minutes" />, <SourceLink source="S5" document="minutes" /> and <a href="/sources/#outstanding-records">outstanding local and regional records</a>.</p>
+        <h2 id="next-steps">What happens next?</h2>
+        <p>The council vote set the rule, and the engineer cited it when asked about Gateway. The current permit file would show what the city has done, what Gateway still needs to do and which streets the project covers. A signed agreement, if there is one, would show any promises about coverage, service, construction and fees.</p>
+        <p>Permit files for other providers would help show whether the city used the same rules for similar work. A date for construction or service in Arden Hills is still unverified. <SourceLink source="S4" document="minutes" />, <SourceLink source="S5" document="minutes" /> and <a href="/sources/#outstanding-records">outstanding local and regional records</a>.</p>
         <h3 class="font-editorial text-2xl leading-tight text-ink">What I want to change</h3>
-        <p>I want the council to reconsider Resolution 2026-007 and revise or remove the disputed franchise prerequisite so applications receive timely, lawful review. I want clear, consistent requirements for comparable providers, public updates on permit decisions and construction timing, and a plan to encourage more gigabit fiber, especially in the north. The city can pursue those goals while enforcing lawful construction and restoration standards.</p>
-        <p>I’ll judge success by whether residents can order gigabit fiber and have a meaningful choice of providers. Residents can bring those goals to the council and ask for specific actions. <a href="/get-involved/">Requests to bring to city officials</a>.</p>
+        <p>I want the council to change or remove the rule that providers must get a separate agreement before the city issues permits. That means revisiting Resolution 2026-007 so projects get a prompt review under state law. The city can still make sure crews work safely and repair what they disturb.</p>
+        <p>I want the same rules for providers doing similar work, clear updates on permits and timing, and a plan to bring gigabit fiber to more neighborhoods, especially in the north.</p>
+        <p>I’ll judge success by whether residents can order gigabit fiber and have a real choice of providers. If you want the council to act, you can start with one specific request. <a href="/get-involved/">Requests to bring to city officials</a>.</p>
       </section>
     </div>
   </article>
