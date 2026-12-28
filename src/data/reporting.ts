@@ -86,7 +86,7 @@ export const sources = {
   },
   S11: {
     title: 'November 9, 2026 order granting a temporary injunction in the Blaine case',
-    note: 'Gateway Infrastructure, LLC d/b/a Gateway Fiber v. City of Blaine, Minnesota, and North Metro Telecommunications Commission. Anoka County District Court, Tenth Judicial District, case 02-CV-26-7043. In Minnesota Court Records Online (MCRO) Document Search, enter 02-CV-26-7043 and select Find Documents. In the results, open Order-Other filed November 9, 2026, at docket index #37. That entry contains the 15-page signed injunction. Index #38 is the separate notice of filing. See pp. 1–4 (¶¶ 1–11) for preliminary facts, pp. 7–8 (¶¶ 20–29) for harms and retained authority, pp. 9–11 (¶¶ 30–41) for legal reasoning, and pp. 14–15 (operative ¶¶ 1–3) for the court’s directives. I have not independently confirmed who signed the order or whether there has been later docket activity.',
+    note: 'Gateway Infrastructure, LLC d/b/a Gateway Fiber v. City of Blaine, Minnesota, and North Metro Telecommunications Commission. Anoka County District Court, Tenth Judicial District, case 02-CV-26-7043. In Minnesota Court Records Online (MCRO) Document Search, enter 02-CV-26-7043 and select Find Documents. In the results, open Order-Other filed November 9, 2026, at docket index #37. Index #37 is the 15-page injunction. Index #38 is the separate notice of filing. See pp. 1–4 (¶¶ 1–11) for preliminary facts, pp. 7–8 (¶¶ 20–29) for harms and retained authority, pp. 9–11 (¶¶ 30–41) for legal reasoning, and pp. 14–15 (operative ¶¶ 1–3) for the court’s directives. I could not independently retrieve the signed order from MCRO for this review. The page and paragraph references are to index #37. The signer and any later docket activity remain unverified.',
     links: {
       order: { label: 'MCRO document search for case 02-CV-26-7043, index #37', href: 'https://publicaccess.courts.state.mn.us/DocumentSearch/' },
     },
@@ -203,16 +203,18 @@ export const sources = {
   },
   S24: {
     title: 'WH Link, LLC v. City of Otsego, 664 N.W.2d 390 (Minn. App. 2003)',
-    note: 'Minnesota Court of Appeals, C7-02-2062, July 1, 2003. The court affirmed the city’s authority to require a franchise and a service-area condition for WH Link’s proposed television programming. See the facts and parts I–III of the opinion. The commission lawyer cited the case in the October 29 memo (S1).',
+    note: 'Minnesota Court of Appeals, C7-02-2062, July 1, 2003. The court affirmed the city’s authority to require a franchise and a service-area condition for WH Link’s proposed television programming. See Facts for the existing telephone and internet service, part I for the cable franchise requirement, and part II.B for the service-area condition. The commission lawyer cited the case in the October 29 memo (S1).',
     links: {
       opinion: { label: 'Minnesota Court of Appeals opinion in WH Link v. Otsego', href: 'https://law.justia.com/cases/minnesota/court-of-appeals/2003/op022062-0701.html' },
     },
   },
   S25: {
     title: 'Minnesota Equal Access to Broadband Act, SF 2045 and HF 974',
-    note: '94th Legislature. As introduced, SF 2045 § 5, p. 3, lines 15–33, would expressly allow local broadband franchise requirements and fees. The Senate committee log shows the bill was laid over March 21, 2025, for possible inclusion in an omnibus bill. The bill histories show no enactment of SF 2045 or HF 974.',
+    note: '94th Legislature. As introduced, SF 2045 § 5, p. 3, would expressly authorize broadband franchise requirements and fees. Section 7, p. 5, would expressly exclude broadband-only providers from the telecommunications right-of-way user definition. Section 10, p. 9, would remove the franchise and right-of-way payment prohibition for qualifying users. The Senate committee log shows the bill was laid over March 21, 2025, for possible inclusion in an omnibus bill. The bill histories show no enactment of SF 2045 or HF 974.',
     links: {
       bill: { label: 'SF 2045 as introduced, § 5, p. 3', href: 'https://www.revisor.mn.gov/bills/94/2025/0/SF/2045/versions/0/#pl.3.16' },
+      definition: { label: 'SF 2045 as introduced, § 7, p. 5', href: 'https://www.revisor.mn.gov/bills/94/2025/0/SF/2045/versions/0/#pl.5.6' },
+      prohibition: { label: 'SF 2045 as introduced, § 10, p. 9', href: 'https://www.revisor.mn.gov/bills/94/2025/0/SF/2045/versions/0/#pl.9.1' },
       senate: { label: 'SF 2045 Senate bill history', href: 'https://www.revisor.mn.gov/bills/94/2025/0/SF/2045/' },
       house: { label: 'HF 974 House companion and bill history', href: 'https://www.revisor.mn.gov/bills/94/2025/0/HF/974/' },
       committee: { label: 'Senate committee bill log, March 21, 2025 entry, p. 13 (PDF)', href: 'https://www.lrl.mn.gov/archive/minutes/senate/2025/ag/Ag_2025_Bill-Log.pdf#page=13' },
