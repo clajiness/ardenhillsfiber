@@ -6,6 +6,12 @@ import { sources } from '../data/reporting';
 
 <SectionLayout title="Sources" description="City records, Minnesota statutes and public statements cited in the reporting.">
   <ReportingStatus />
+  <h2 id="fiber-map-methodology">Gigabit fiber map methodology</h2>
+  <p>The map uses the Minnesota fiber-to-the-premises file from the <a href="#s17">FCC’s Broadband Data Collection</a>, with availability as of <time datetime="2026-06-30">June 30, 2026</time> and a file revision dated <time datetime="2026-12-22">December 22, 2026</time>. It selects technology code 50, residential-only or combined residential and business service, and advertised speeds of at least 1,000 Mbps down and 100 Mbps up on the same provider record.</p>
+  <p>Each FCC location ID is counted once across providers and assigned to its reported H3 resolution-8 hexagon. The map covers the full Arden Hills city boundary and neighboring areas. The <a href="/maps/arden-hills-gigabit-fiber-cell-counts.csv" download>cell-count CSV</a> covers the full 210 hexagons touching the frame, including portions outside city limits or the frame itself. Counts vary with housing density. A location can contain multiple housing units. Matching residential location totals by hexagon remain unverified, so the map reports counts only.</p>
+  <p>The <a href="#s18">basemap sources</a> provide municipal limits, road geometry, water reference features and land-use context. The Army Training Site and Rice Creek Commons markers indicate general site locations from the city’s ownership map. The map draws no parcel limits around them and does not derive land use from FCC counts. Later <a href="#s19">Shoreview construction records</a> document installation activity without establishing service availability at specific addresses.</p>
+
+  <h2>Source index</h2>
   <p>PDF links open at the relevant page where the viewer supports it. The page references below use the numbering printed on the documents.</p>
   <ol class="divide-y divide-rule" role="list">
     {Object.entries(sources).map(([id, source]) => (

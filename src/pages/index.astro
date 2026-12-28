@@ -1,5 +1,5 @@
 ---
-import FiberIllustration from '../components/FiberIllustration.astro';
+import FiberAvailability from '../components/FiberAvailability.astro';
 import ReportingStatus from '../components/ReportingStatus.astro';
 import SourceLink from '../components/SourceLink.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -14,12 +14,12 @@ const sections = [
 ];
 ---
 
-<BaseLayout description="Independent reporting on Arden Hills fiber permits, including a side-by-side check of the records behind the city’s franchise requirement.">
+<BaseLayout description="Independent reporting on Arden Hills fiber broadband, with a map of provider-reported gigabit availability and a document check on the city’s franchise requirement.">
   <div class="site-width">
-    <section class="grid items-center gap-7 border-b border-rule py-9 sm:gap-9 sm:py-12 lg:grid-cols-[1.4fr_1fr] lg:gap-12 lg:py-16" aria-labelledby="home-title">
+    <section class="border-b border-rule py-8 sm:py-10" aria-labelledby="home-title">
       <div>
         <p class="eyebrow mb-4 text-sea">Independent local coverage</p>
-        <h1 id="home-title" class="hero-title">Fiber broadband<br /> in Arden Hills</h1>
+        <h1 id="home-title" class="hero-title">Fiber broadband in Arden Hills</h1>
         <p class="mt-5 max-w-lg text-lg leading-relaxed text-muted">
           One Arden Hills resident runs this publication independently of the City of Arden Hills, the North Suburban Communications Commission and internet service providers.
           It follows the local fiber rollout and the public records behind it.
@@ -28,8 +28,9 @@ const sections = [
           Read the timeline <span aria-hidden="true">→</span>
         </a>
       </div>
-      <FiberIllustration />
     </section>
+
+    <FiberAvailability />
 
     <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="document-check-lead">
       <p class="eyebrow mb-3 text-sea">Document check</p>
