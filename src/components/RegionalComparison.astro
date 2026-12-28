@@ -6,30 +6,30 @@ const cities = [
     name: 'Arden Hills',
     date: '2026-02-09',
     dateLabel: 'February 9, 2026',
-    action: '5–0 consent-calendar vote',
-    permit: 'Resolution 2026-007 directs staff to require a franchise before the city issues fiber construction permits in public rights-of-way.',
+    action: '5–0 vote on a group of items',
+    permit: 'Resolution 2026-007 tells staff to require a franchise before issuing permits to build fiber in the public right-of-way.',
     commission: 'North Suburban Communications Commission (NSCC)',
-    limits: 'Gateway’s current Arden Hills application status remains unverified.',
+    limits: 'What happened with Gateway’s application is still unclear.',
     links: [sources.S3.links.resolution, sources.S4.links.minutes],
   },
   {
     name: 'Maple Grove',
     date: '2026-03-16',
     dateLabel: 'March 16, 2026',
-    action: '5–0 consent-calendar vote',
-    permit: 'Under the packet text of Ordinance 26-04, broadband-only providers need a franchise before the city considers a right-of-way application complete.',
+    action: '5–0 vote on a group of items',
+    permit: 'Under the packet copy of Ordinance 26-04, internet-only providers need a franchise before the city counts a permit application as complete.',
     commission: 'Northwest Suburbs Cable Communications Commission (NWSCCC)',
-    limits: 'The effective date, later code history and any current permit disposition remain unverified.',
+    limits: 'When the rule took effect, any later changes to the city code and current permit outcomes remain unverified.',
     links: [sources.S12.links.ordinance, sources.S12.links.minutes],
   },
   {
     name: 'Blaine',
     date: '2026-11-09',
     dateLabel: 'November 9, 2026',
-    action: 'Temporary injunction granted',
-    permit: 'The order bars the named defendants from making the disputed cable franchise a condition of ordinary permit review for Gateway during the relief period.',
+    action: 'Judge issues a temporary order',
+    permit: 'The order barred Blaine and its commission from requiring the disputed cable franchise before reviewing Gateway’s permits under the usual rules.',
     commission: 'North Metro Telecommunications Commission (NMTC)',
-    limits: 'The order is temporary and party-specific. It includes a conditional 5% franchise fee. Later docket activity remains unverified.',
+    limits: 'The order applies only to this case. It includes a 5% franchise fee if certain conditions are met. Later court activity remains unverified.',
     links: [sources.S11.links.order],
     locator: 'Order, pp. 14–15.',
   },
@@ -37,13 +37,13 @@ const cities = [
 ---
 
 <figure aria-labelledby="regional-comparison">
-  <h2 id="regional-comparison">How three cities handled fiber permits</h2>
-  <p class="mt-3 max-w-2xl">Each city works with a different commission. The Blaine order preserved ordinary municipal permit requirements.</p>
+  <h3 class="font-editorial text-2xl leading-tight text-ink" id="regional-comparison">How three cities handled fiber permits</h3>
+  <p class="mt-3 max-w-2xl">Arden Hills added a step before issuing permits. Maple Grove added it before an application counts as complete. Blaine kept its usual permit rules after a judge set the disputed franchise step aside for Gateway. Each city works with a different commission.</p>
   <div class="city-grid mt-5">
     {cities.map((city) => (
       <article class="city-card border border-rule border-t-2 border-t-sea bg-surface text-base">
         <header class="bg-wash px-4 py-4 sm:px-5">
-          <h3 class="font-editorial text-2xl leading-tight text-ink">{city.name}</h3>
+          <h4 class="font-editorial text-2xl leading-tight text-ink">{city.name}</h4>
           <time class="eyebrow mt-2 block text-sea" datetime={city.date}>{city.dateLabel}</time>
           <p class="mt-1 font-semibold text-ink">{city.action}</p>
         </header>
@@ -57,7 +57,7 @@ const cities = [
             <dd>{city.commission}</dd>
           </div>
           <div>
-            <dt>Limits of this record</dt>
+            <dt>What’s still unclear</dt>
             <dd>{city.limits}</dd>
           </div>
         </dl>

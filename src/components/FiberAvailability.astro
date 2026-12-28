@@ -11,9 +11,9 @@ const bins = [
 ---
 
 <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="fiber-divide">
-  <h2 id="fiber-divide" class="home-section-title">The fiber divide</h2>
+  <h2 id="fiber-divide" class="home-section-title">Where providers report fast fiber</h2>
   <div class="reading-column mt-4">
-    <p>In the June FCC snapshot, many hexagons around northern Arden Hills show few or no reported gigabit fiber locations. Several near and south of I‑694 show more, particularly in southern Arden Hills and west toward New Brighton. This is a comparison of whole hexagons, some of which cross city limits.</p>
+    <p>In June 2026, providers reported few or no locations with gigabit fiber in many parts of northern Arden Hills. Several areas near and south of I‑694 show more, especially in southern Arden Hills and west toward New Brighton. The data come from the Federal Communications Commission (FCC). Each six-sided map cell shows a total, and some cells cross city limits.</p>
   </div>
 
   <figure class="mt-6" aria-labelledby="fiber-divide">
@@ -25,12 +25,12 @@ const bins = [
           src="/maps/arden-hills-gigabit-fiber-map.svg"
           width="982"
           height="801"
-          alt="Hexagon counts for Arden Hills and its neighbors. Many cells around the northern training site show few or no qualifying reports. Several cells near and south of I‑694 show more. Lexington Avenue marks the city’s eastern edge."
+          alt="Map of reported gigabit fiber in Arden Hills and nearby cities. Many cells around the northern training site show few or no locations with reported gigabit fiber. Several cells near and south of I‑694 show more. Lexington Avenue follows part of the city’s eastern boundary."
         />
       </div>
       <div class="border-t border-rule p-4 text-sm text-ink sm:p-5 lg:border-t-0 lg:border-l">
-        <h3 class="font-editorial text-xl leading-tight">Locations per hexagon</h3>
-        <p class="mt-2 text-muted">Residential fiber at ≥1,000/100 Mbps</p>
+        <h3 class="font-editorial text-xl leading-tight">Locations per map cell</h3>
+        <p class="mt-2 text-muted">Home fiber at 1,000 Mbps down and 100 Mbps up or faster</p>
         <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-2 lg:flex-col" role="list">
           {bins.map(({ label, color }) => (
             <li class="flex items-center gap-2">
@@ -49,15 +49,15 @@ const bins = [
     </div>
 
     <figcaption class="mt-4 text-sm leading-relaxed text-muted">
-      <time datetime="2026-06-30">June 30, 2026</time> availability snapshot ·
-      <time datetime="2026-12-22">December 22, 2026</time> dataset revision.
-      Each cell counts distinct locations with a qualifying provider report. A zero means the file contains no qualifying report for that cell.
+      <time datetime="2026-06-30">June 30, 2026</time> availability data ·
+      <time datetime="2026-12-22">December 22, 2026</time> file update.
+      Each cell counts a location once if any provider reported home fiber there at those speeds. Zero means no provider reported service at those speeds in that cell.
     </figcaption>
   </figure>
 
   <div class="reading-column mt-5">
-    <p>Counts reflect housing density as well as reported availability. They do not measure subscribers, households, or coverage percentages. The city’s <SourceLink source="S18" document="land">land-use map</SourceLink> identifies an Army training site and the Rice Creek Commons redevelopment area in the north. Those markers provide context for reading the residential counts. The FCC data alone cannot establish how much of the pattern is due to the city’s <a href="/issues/#document-check">franchise requirement</a>.</p>
-    <p>In December, Shoreview listed <SourceLink source="S19" document="gateway">Gateway Fiber</SourceLink> and <SourceLink source="S19" document="att">Forged Fiber–AT&amp;T</SourceLink> installation as ongoing. The June snapshot cannot show work that happened after June 30. Shoreview’s construction pages do not establish when service became available at any particular address.</p>
+    <p>A cell with more housing can have a higher count. The map does not count subscribers or households, and it does not show what share of a cell has service. The city’s <SourceLink source="S18" document="land">land-use map</SourceLink> identifies an Army training site and the Rice Creek Commons redevelopment area in the north. The markers help show where land is used for purposes other than housing or is set aside for redevelopment. The FCC data leave open why providers offer service in some places and not others.</p>
+    <p>In December, Shoreview listed <SourceLink source="S19" document="gateway">Gateway Fiber</SourceLink> and <SourceLink source="S19" document="att">Forged Fiber–AT&amp;T</SourceLink> installation as ongoing. The June data miss any work after June 30. Shoreview’s construction pages give no date for service at a specific address.</p>
     <ul class="flex flex-wrap gap-x-5 gap-y-2 !list-none !space-y-0 !ps-0 text-sm" role="list">
       <li><a href="/maps/arden-hills-gigabit-fiber-june-2026.svg">Full-resolution map</a></li>
       <li><a href="/maps/arden-hills-gigabit-fiber-cell-counts.csv" download>Cell counts (CSV)</a></li>

@@ -1,30 +1,34 @@
 ---
 import FiberAvailability from '../components/FiberAvailability.astro';
-import ReportingStatus from '../components/ReportingStatus.astro';
 import SourceLink from '../components/SourceLink.astro';
+import ReportingStatus from '../components/ReportingStatus.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const sections = [
-  { title: 'Timeline', href: '/timeline/', summary: 'Follow key events in the order they happened.' },
-  { title: 'The Issues', href: '/issues/', summary: 'Understand the debate over permits, coverage, fees and state law.' },
+  { title: 'The Story', href: '/issues/', summary: 'See what Gateway proposed and how the city changed the permit rules.' },
+  { title: 'Timeline', href: '/timeline/', summary: 'Find key events in the order they happened.' },
   { title: 'Updates', href: '/updates/', summary: 'Find new reporting and changes to existing coverage.' },
-  { title: 'Sources', href: '/sources/', summary: 'Find the public records and primary sources behind the coverage.' },
-  { title: 'FAQ', href: '/faq/', summary: 'Get answers about Gateway’s application, the council vote and service timing.' },
-  { title: 'Get Involved', href: '/get-involved/', summary: 'Check service at your address, contact the council and share the reporting.' },
-  { title: 'About', href: '/about/', summary: 'Learn about the publication’s independence and editorial standards.' },
+  { title: 'Sources', href: '/sources/', summary: 'Read the city records, court documents and data behind the story.' },
+  { title: 'FAQ', href: '/faq/', summary: 'Get quick answers about the vote, Gateway’s plans and when service might start.' },
+  { title: 'Get Involved', href: '/get-involved/', summary: 'Find specific requests to bring to city officials and check service at your address.' },
+  { title: 'About', href: '/about/', summary: 'See why I started the site and how I check the facts.' },
 ];
 ---
 
-<BaseLayout description="A resident-led effort to expand gigabit fiber access and internet provider choice across Arden Hills, especially in northern neighborhoods.">
+<BaseLayout description="I want every Arden Hills neighborhood, especially in the north, to have fast fiber internet and a choice of providers.">
   <div class="site-width">
     <section class="border-b border-rule py-8 sm:py-10" aria-labelledby="home-title">
       <div>
         <h1 id="home-title" class="hero-title max-w-5xl">Fiber should be an option for every Arden Hills resident</h1>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          I live in Arden Hills, and I started this project because I want residents in every neighborhood, especially in the north, to have access to gigabit fiber and a real choice of internet providers. I map where providers report offering fiber and read the public records to understand what’s shaping the rollout.
+          I live in Arden Hills. I want every neighborhood, especially in the north, to have fast fiber internet and a real choice of providers. I map where providers say they offer service and read public records to see what shapes where they build.
         </p>
+        <div class="reading-column mt-5">
+          <p>Gateway Fiber applied to build home internet service around Karth Lake. The City Council then told staff to require a separate agreement, called a franchise, before issuing fiber construction permits. That extra step matters if you’re waiting for another internet option. Gateway’s permit status and any service date are still unclear.</p>
+          <p class="text-sm"><SourceLink source="S1" document="memo">City staff’s report on Gateway’s application</SourceLink>, <SourceLink source="S3" document="resolution">Resolution 2026-007</SourceLink> and <SourceLink source="S4" document="minutes">the council’s vote</SourceLink>.</p>
+        </div>
         <div class="mt-6 flex flex-wrap gap-3">
-          <a class="primary-link" href="#reporting-title">Understand the issue <span aria-hidden="true">→</span></a>
+          <a class="primary-link" href="/issues/">Read the story <span aria-hidden="true">→</span></a>
           <a class="inline-flex min-h-11 items-center border border-sea px-4 py-2.5 text-sm font-semibold text-sea hover:bg-wash" href="/get-involved/">See how you can help</a>
         </div>
       </div>
@@ -32,34 +36,29 @@ const sections = [
 
     <FiberAvailability />
 
+    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="advocacy-title">
+      <h2 id="advocacy-title" class="home-section-title">What I want to see change</h2>
+      <div class="reading-column mt-5">
+        <ul>
+          <li><strong>Review fiber permits without unnecessary delays.</strong> I want the council to change or remove the rule that providers must get a separate agreement before the city issues permits. That rule is in Resolution 2026-007. The city should review applications promptly and follow state law.</li>
+          <li><strong>Give providers a fair chance to compete.</strong> Publish the rules and apply them consistently to providers asking to do similar work.</li>
+          <li><strong>Bring fast fiber to more neighborhoods.</strong> Encourage providers to offer gigabit speeds across the city, especially in northern neighborhoods with few fiber options.</li>
+          <li><strong>Tell residents where things stand.</strong> Post which permits are pending, what’s still needed, what the city has decided and when work might start.</li>
+        </ul>
+        <p>The city can still inspect work and require crews to repair what they disturb. I’ll judge success by whether residents can order gigabit fiber and have a real choice of providers.</p>
+        <p><a href="/get-involved/">See what to ask city officials to do</a>.</p>
+      </div>
+    </section>
+
     <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="reporting-title">
-      <h2 id="reporting-title" class="home-section-title">Why is fiber permitting disputed?</h2>
+      <h2 id="reporting-title" class="home-section-title">Read the records behind the story</h2>
       <div class="reading-column mt-5">
-        <p>In January 2026, city staff reported that Gateway Fiber had applied to install fiber around Karth Lake and in nearby northeastern neighborhoods. Staff wanted to coordinate installation with planned road work. Read the <SourceLink source="S1" document="memo" />.</p>
-        <p>On February 9, the City Council voted 5–0 on the consent calendar that included Resolution 2026-007. The resolution gives the North Suburban Communications Commission authority over broadband franchising and tells city staff to require a franchise agreement before issuing fiber construction permits in public rights-of-way, such as city streets. In April, an engineer cited that requirement when asked about coordinating Gateway’s work with the road project. Read the <SourceLink source="S4" document="minutes" />, <SourceLink source="S3" document="resolution" /> and <SourceLink source="S5" document="minutes" />.</p>
-        <p>City officials discussed neighborhood coverage, customer service, street restoration and city revenue. Gateway argues that cable television rules should not apply to its internet-only service. The extra approval step can affect when construction begins and when residents can choose another provider. Gateway’s current permit status and any service date in Arden Hills remain unverified. Read the <SourceLink source="S6" document="minutes" /> and <SourceLink source="S9" document="petition" />.</p>
-        <p>Availability is whether you can order fiber at your address. Affordability depends on what service costs and what your household can pay. The map shows reported availability, and <a href="/issues/#fees">the records on potential franchise fees</a> leave any effect on prices open.</p>
+        <p><a href="/issues/">Read the investigation</a> into how Gateway’s proposal to build fiber in the Karth Lake area became a dispute over the city’s permit requirements.</p>
+        <ul>
+          <li id="document-check-lead"><a href="/issues/#document-check">Compare what the lawyer wrote with what the city required</a>.</li>
+          <li id="latest-development"><a href="/issues/#injunction">See what the court’s temporary order changed in Blaine</a>.</li>
+        </ul>
         <ReportingStatus />
-      </div>
-    </section>
-
-    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="document-check-lead">
-      <p class="eyebrow mb-3 text-sea">Document check</p>
-      <h2 id="document-check-lead" class="home-section-title">How a legal interpretation became a city requirement</h2>
-      <div class="reading-column mt-5">
-        <p>Commission counsel called the cable classification “more likely.” City staff wrote “is considered.” The February resolution packet kept “likely” while directing staff to require a franchise before issuing fiber construction permits. Compare the <SourceLink source="S1" document="counsel" />, <SourceLink source="S3" document="memo" /> and <SourceLink source="S3" document="resolution" />.</p>
-        <p><a href="/issues/#document-check">See the records side by side and what the wording changes mean</a>.</p>
-        <p>A council member said Comcast was exempt before the city adopted its fiber permit rule. The records leave open whether the city applied that rule differently to comparable projects. <a href="/issues/#provider-treatment">Compare the providers and the permit records</a>. <SourceLink source="S2" document="fees">January work session minutes, p. 5</SourceLink> and <SourceLink source="S3" document="resolution">Resolution 2026-007, items 2–3</SourceLink>.</p>
-      </div>
-    </section>
-
-    <section class="border-b border-rule py-9 sm:py-12" aria-labelledby="latest-development">
-      <time class="eyebrow mb-3 block text-sea" datetime="2026-11-09">November 9, 2026</time>
-      <h2 id="latest-development" class="home-section-title">Minnesota court grants Gateway temporary relief in Blaine</h2>
-      <div class="reading-column mt-5">
-        <p>Anoka County District Court found Gateway likely to qualify as a telecommunications right-of-way user under Minnesota law. The November 9 order barred Blaine and the North Metro Telecommunications Commission from using the disputed cable franchise to block ordinary permit review for Gateway during the relief period. It approved no individual permits. See the order, pp. 9–11 and 14–15. <SourceLink source="S11" document="order" />.</p>
-        <p>Arden Hills adopted a similar franchise prerequisite in February. The Blaine order directs no action by Arden Hills or its commission, and Gateway’s local permit status and service date remain unverified. See <SourceLink source="S3" document="resolution" /> and the <SourceLink source="S4" document="minutes" />.</p>
-        <p><a href="/issues/#injunction">Read what the injunction does and does not do</a> or <a href="/issues/#regional-comparison">compare Arden Hills, Maple Grove and Blaine</a>.</p>
       </div>
     </section>
 
